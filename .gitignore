@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env*.local
+*.log
+
+# user-uploaded gallery images (managed by /admin, persisted on the server)
+public/uploads/*
+!public/uploads/.gitkeep

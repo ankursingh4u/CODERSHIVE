@@ -1,0 +1,100 @@
+'use client';
+import { useRef } from 'react';
+import Link from 'next/link';
+import { motion, useScroll, useTransform } from 'framer-motion';
+import TiltCard from './TiltCard';
+
+const EASE = [0.65, 0, 0.15, 1];
+
+const CASES = [
+  {
+    n: 'N°01', k: 'GLOBAL EXPANSION', t: 'D2C brand expansion to the US market',
+    d: 'Delaware incorporation, Stripe payments and a localized marketing plan for an Indian D2C brand.',
+    chips: ['INCORPORATION', 'STRIPE', 'GTM PLAN'],
+    m: [['200%', 'revenue growth'], ['50K+', 'US customers'], ['3 months', 'to launch']],
+    href: '/global'
+  },
+  {
+    n: 'N°02', k: 'URL SHORTENER', t: 'redacted',
+    d: 'Link shortening with custom expiry, password protection, a personal dashboard and an API for developers. Our own product, live.',
+    chips: ['LIVE PRODUCT', 'NEXT.JS', 'API'],
+    img: '/assets/previews/redacted.jpg', live: 'https://redacted'
+  },
+  {
+    n: 'N°03', k: 'AI SEARCH', t: 'redacted',
+    d: 'Scores how often ChatGPT, Gemini and other AI engines recommend a brand, and closes the gaps with AI-optimized content.',
+    chips: ['LIVE PRODUCT', 'NEXT.JS', 'MOTION'],
+    img: '/assets/previews/redacted.jpg', live: 'https://redacted'
+  },
+  {
+    n: 'N°04', k: 'HOSPITALITY', t: "redacted Seafood & Takeaway",
+    d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand that smells like the ocean.',
+    chips: ['CLIENT SITE', 'LIVE MENU', 'WEB BUILD'],
+    img: '/assets/previews/redacted-seafood.jpg', live: 'https://redacted.com'
+  },
+  {
+    n: 'N°05', k: 'E-COMMERCE', t: 'Shopify apps and stores',
+    d: 'Custom Shopify apps and stores with multi-currency checkout and international shipping for brands selling abroad.',
+    chips: ['SHOPIFY', 'MULTI-CURRENCY', 'GLOBAL-E'],
+    img: '/assets/photos/work-shopify.jpg', href: '/services'
+  }
+];
+
+/* Scroll-parallax screenshot inside a 3D tilt card; live products open their
+   real sites in a new tab. Wide frames match the screenshots' real 2.2:1
+   ratio so nothing is cropped away; the parallax rides a gentle zoom. */
+function Shot({ img, alt, live, href, wide }) {
+  const ref = useRef(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
+  const y = useTransform(scrollYProgress, [0, 1], ['-4%', '4%']);
+  return (
+    <div ref={ref} className="case-3d">
+      <TiltCard as="a" className={`case-shot${wide ? ' wide' : ''}`}
+        href={live || href}
+        {...(live ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
+        {live && <span className="live-chip"><i className="air-dot" />LIVE</span>}
+        <motion.img src={img} alt={alt} loading="lazy" style={{ y, scale: 1.1 }} />
+      </TiltCard>
+    </div>
+  );
+}
+
+/** Reflekt-style editorial case list: numbered mono labels, huge titles,
+ *  parallax screenshots, metric blocks and hairline separators. */
+export default function CaseStudies() {
+  return (
+    <section className="cases band tight">
+      <div className="wrap">
+        {CASES.map((c, i) => (
+          <motion.article className={`case ${i % 2 ? 'flip' : ''}`} key={c.n}
+            initial={{ opacity: 0, y: 70 }} whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.25 }} transition={{ duration: 0.9, ease: EASE }}>
+            <div className="case-copy">
+              <span className="case-n">{c.n} / {c.k}</span>
+              <h3>{c.t}</h3>
+              <p>{c.d}</p>
+              <div className="case-chips">
+                {c.chips.map((ch) => <i key={ch}>{ch}</i>)}
+              </div>
+              {c.m && (
+                <div className="metrics">
+                  {c.m.map(([a, b]) => <div key={b}><b>{a}</b><span>{b}</span></div>)}
+                </div>
+              )}
+              {c.live
+                ? <a className="rail-open" href={c.live} target="_blank" rel="noopener noreferrer">VISIT LIVE SITE <i>↗</i></a>
+                : <Link className="rail-open" href={c.href}>OPEN CASE <i>→</i></Link>}
+            </div>
+            {c.img
+              ? <Shot img={c.img} alt={c.t} live={c.live} href={c.href} wide={c.img.includes('/previews/')} />
+              : (
+                <div className="case-shot case-type" aria-hidden="true">
+                  <span>US<i>.</i></span>
+                </div>
+              )}
+          </motion.article>
+        ))}
+      </div>
+    </section>
+  );
+}

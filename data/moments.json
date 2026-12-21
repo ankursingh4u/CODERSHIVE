@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "img": "/assets/gall/hive-01.jpg",
+    "k": "JAIPUR / MIDNIGHT",
+    "t": "Flat tire at midnight. Fixed it ourselves, obviously."
+  },
+  {
+    "id": "m2",
+    "img": "/assets/gall/hive-08.jpg",
+    "k": "THE DESK / BUILD HOURS",
+    "t": "Heads down, editor open, chai going cold."
+  },
+  {
+    "id": "m3",
+    "img": "/assets/gall/hive-13.jpg",
+    "k": "ON THE ROAD / TEAM",
+    "t": "The hive travels together."
+  },
+  {
+    "id": "m4",
+    "img": "/assets/gall/hive-19.jpg",
+    "k": "OFFICE CAT / QA DEPT",
+    "t": "Chief morale officer, on patrol."
+  }
+]
