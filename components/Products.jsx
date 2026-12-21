@@ -37,7 +37,7 @@ export default function Products() {
               <article className="product" style={{ '--k': k }} key={p.name}>
                 <div className="p-text">
                   <span className="kind">N°0{k + 1} / {p.kind.toUpperCase()}</span>
-                  <h3>{p.name}{p.ph && <span className="ph">placeholder</span>}</h3>
+                  <h3>{p.name}</h3>
                   <p>{p.d}</p>
                   <ul>{p.f.map((f) => <li key={f}>{f}</li>)}</ul>
                   <a className="btn ghost small" href={p.url || '#contact'} target={p.url ? '_blank' : undefined} rel={p.url ? 'noopener' : undefined}>

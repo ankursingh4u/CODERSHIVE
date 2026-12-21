@@ -5,9 +5,6 @@ and the floating hero mockup, GSAP + ScrollTrigger for the pinned process track 
 product-card stack-scroll, react-three-fiber (Three.js) for the ambient particle-network
 hero background, and Lenis for smooth scrolling.
 
-The previous no-build static version (plain HTML/CSS/JS, 3D honeycomb hero) is kept in
-`legacy-static/` for reference and is not served by anything.
-
 ## Run it
 
 ```
@@ -31,15 +28,9 @@ Then open http://localhost:3000.
   - `ScrollVideoSequence.jsx` frame-by-frame scroll-scrub player — see below
   - `ProductMockups.jsx` illustrated fallback screens used only when a product has no `img`
 
-## Fill in before going live
+## Before going live
 
-Everything marked `ph: true` in `data/site.js` shows a "placeholder" badge on the page.
-
-1. Product names: CodersHive CRM, CodersHive Hotel PMS, CodersHive Hospital PMS, Shopify apps.
-2. Projects 2 to 4 in the Work section (name, description, results).
-3. Client logos (six slots in the Clients section).
-4. Team: names, roles, one-line bios and photos (CEO and Founder, two Co-founders, Head of Engineering).
-5. Contact form: set `NEXT_PUBLIC_CONTACT_ENDPOINT` in `.env.local` so submissions actually send somewhere.
+Contact form: set `NEXT_PUBLIC_CONTACT_ENDPOINT` in `.env.local` so submissions actually send somewhere.
 
 ## Scroll-scrubbed video clips
 

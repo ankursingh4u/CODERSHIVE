@@ -7,7 +7,7 @@ export const SITE = {
     phoneHref: '+918279287761',
     hours: 'Mon to Fri 9 AM to 6 PM · Sat 10 AM to 2 PM',
     city: 'Jaipur, India',
-    address: '4th Floor, Dalda Factory Road, Above Kotak Mahindra Bank, Mahaveer Nagar 2, Durgapura, Jaipur - 302018, India'
+    address: 'Fourth Floor, Dalda Factory Rd (above Kotak Mahindra Bank, opposite the Indian Oil Petrol Pump), Mahaveer Nagar 2, Maharani Farm, Gayatri Nagar B, Durgapura, Jaipur, Rajasthan 302018'
   },
 
   // Home page narrative. `k` is the marker shown on the timeline rail.

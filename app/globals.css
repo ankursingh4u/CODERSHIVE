@@ -146,7 +146,6 @@ main,.foot{position:relative}
 .head{display:grid;gap:14px;margin-bottom:clamp(36px,5vw,60px);position:relative;z-index:1}
 .head p{color:var(--muted);font-size:18px;max-width:60ch}
 .note{margin-top:22px;color:var(--muted);font:400 12px var(--mono);letter-spacing:.04em}
-.ph{display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 8px;border:1px dashed var(--red);border-radius:999px;color:var(--red);font:500 11px var(--mono);letter-spacing:.04em}
 .band.accent{overflow:hidden}
 .section-blob{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0;opacity:.1}
 .section-blob.navy{background:var(--navy-l)}
@@ -432,14 +431,9 @@ main,.foot{position:relative}
 .work:not(.lead) .metrics{margin-top:0}
 .work-photo{margin:0 -28px;aspect-ratio:16/10;overflow:hidden}
 .work-photo img{width:100%;height:100%;object-fit:cover}
-/* honest placeholder: tells you exactly what to drop in */
-.work-photo.empty{display:grid;place-items:center;
-  background:linear-gradient(150deg,rgba(11,11,12,.06),rgba(107,12,21,.05));border-bottom:1px dashed var(--line)}
-.work-photo.empty span{color:var(--muted);font:400 11px var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .work.lead{grid-column:1/-1;background:linear-gradient(120deg,rgba(11,11,12,.06),var(--surface) 55%,rgba(107,12,21,.06));padding:clamp(28px,4vw,48px)}
 .work.lead h3{font-size:clamp(24px,3vw,36px);max-width:22ch}
 .work p{color:var(--muted);max-width:60ch}
-.work.is-ph{border-style:dashed}
 .metrics{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:auto;padding-top:10px}
 .metrics b{display:block;font:700 clamp(26px,3vw,40px)/1.1 var(--display);letter-spacing:-.02em}
 .work.lead .metrics b{font-size:clamp(34px,5vw,60px)}
@@ -478,7 +472,6 @@ main,.foot{position:relative}
 .hex img{width:100%;height:100%;object-fit:cover}
 .member b{color:var(--red);font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .member p{color:var(--muted);font-size:15px}
-.member .ph{margin-left:0;margin-top:6px;display:table;margin-inline:auto}
 .careers{margin-top:40px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding:clamp(24px,4vw,40px);border-radius:var(--r);border:1px solid rgba(11,11,12,.2);background:var(--surface);position:relative;z-index:1}
 .careers>div{max-width:70ch;display:grid;gap:8px}
 .careers p{color:var(--muted)}
