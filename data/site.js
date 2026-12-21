@@ -1,5 +1,4 @@
-/* All site copy lives here, so it is easy to edit without touching components.
-   Items marked  ph: true  are placeholders for CodersHive to replace with real content. */
+/* All site copy lives here, so it is easy to edit without touching components. */
 export const SITE = {
 
   contact: {
@@ -107,9 +106,9 @@ export const SITE = {
   work: [
     { t: 'D2C brand expansion to the US market', tag: 'Global expansion', d: 'Delaware incorporation, Stripe payments and a localized marketing plan for an Indian D2C brand.',
       m: [['200%', 'revenue growth'], ['50K+', 'US customers'], ['3 months', 'to launch']] },
-    { t: 'Project name', tag: 'CRM tool', ph: true, d: 'Add a real CRM project here: the client type, what you built and the result.', m: [['00%', 'result one'], ['00', 'result two']] },
-    { t: 'Project name', tag: 'Hotel PMS', ph: true, d: 'Add a real PMS project here: the property, what you built and the result.', m: [['00%', 'result one'], ['00', 'result two']] },
-    { t: 'Project name', tag: 'Shopify app', ph: true, d: 'Add a real Shopify project here: the store, what you built and the result.', m: [['00%', 'result one'], ['00', 'result two']], photo: '/assets/photos/work-shopify.jpg' }
+    { t: "redacted Seafood & Takeaway", tag: 'Client website', d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch.', m: [['Live', 'and taking orders'], ['1 team', 'design to launch']], photo: '/assets/previews/redacted-seafood.jpg' },
+    { t: 'redacted', tag: 'Own product', d: 'URL shortener with custom expiry, password protection and a developer API, built and run in-house.', m: [['Live', 'in production'], ['API', 'for developers']], photo: '/assets/previews/redacted.jpg' },
+    { t: 'redacted', tag: 'Own product', d: 'Scores how often AI engines recommend a brand, and closes the gaps with AI-optimized content.', m: [['Live', 'in production'], ['AI', 'search visibility']], photo: '/assets/previews/redacted.jpg' }
   ],
 
   markets: [
@@ -133,9 +132,9 @@ export const SITE = {
   // lead: true renders centred on the top row, the rest sit below it.
   // img: drop a headshot in /public/assets/team/ and point here; falls back to initials.
   team: [
-    { n: 'Aakash Sharma', r: 'Founder and CEO', lead: true, img: '/assets/team/aakash.png', b: 'One line on background and what they lead.' },
-    { n: 'Harsh Harchandani', r: 'Co-founder', img: '/assets/team/harsh.png', b: 'One line on background and what they lead.' },
-    { n: 'Kiran Varma', r: 'Co-founder', img: '/assets/team/kiran.png', b: 'One line on background and what they lead.' }
+    { n: 'Aakash Sharma', r: 'Founder and CEO', lead: true, img: '/assets/team/aakash.png', b: 'Started CodersHive from one room in Rajasthan. Leads strategy and client delivery — the first call and the final sign-off.' },
+    { n: 'Harsh Harchandani', r: 'Co-founder', img: '/assets/team/harsh.png', b: 'Leads engineering — architecture, code reviews and the weekly demo that keeps every build honest.' },
+    { n: 'Kiran Varma', r: 'Co-founder', img: '/assets/team/kiran.png', b: 'Leads growth and operations — SEO, campaigns and the global expansions that take clients abroad.' }
   ],
 
   // Team journal — real moments from /public/assets/gall. Add more photos
