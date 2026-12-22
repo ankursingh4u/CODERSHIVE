@@ -20,7 +20,7 @@ export default function AdminPage() {
   }, []);
 
   async function refresh() {
-    const r = await fetch('/api/moments');
+    const r = await fetch('/api/moments', { cache: 'no-store' });
     setList(await r.json());
   }
 
@@ -130,9 +130,11 @@ export default function AdminPage() {
                     <input name="file" type="file" accept="image/jpeg,image/png,image/webp,image/gif" />
                   </label>
                   <div className="admin-row">
-                    <button className="btn small" disabled={busy} type="submit">Save</button>
+                    <button className="btn small" disabled={busy} type="submit">{busy ? 'Saving…' : 'Save'}</button>
                     <button className="btn ghost small" type="button" onClick={() => setEditing(null)}>Cancel</button>
                   </div>
+                  {/* errors must be visible HERE, not only in the add form at the top */}
+                  {msg && <p className="form-msg err" role="status">{msg}</p>}
                 </form>
               ) : (
                 <>

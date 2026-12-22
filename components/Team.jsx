@@ -25,7 +25,7 @@ export default function Team() {
      first paint fallback so nothing flashes */
   const [moments, setMoments] = useState(SITE.moments);
   useEffect(() => {
-    fetch('/api/moments')
+    fetch('/api/moments', { cache: 'no-store' })
       .then((r) => r.json())
       .then((d) => { if (Array.isArray(d) && d.length) setMoments(d); })
       .catch(() => {});
