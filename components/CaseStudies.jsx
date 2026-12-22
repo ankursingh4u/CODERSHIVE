@@ -43,13 +43,14 @@ const CASES = [
     n: 'N°06', k: 'E-COMMERCE', t: 'Shopify apps and stores',
     d: 'Custom Shopify apps and stores with multi-currency checkout and international shipping for brands selling abroad.',
     chips: ['SHOPIFY', 'MULTI-CURRENCY', 'GLOBAL-E'],
-    img: '/assets/photos/work-shopify.jpg', href: '/services'
+    img: '/assets/photos/shopify.jpg', href: '/services'
   }
 ];
 
 /* Scroll-parallax screenshot inside a 3D tilt card; live products open their
    real sites in a new tab. Wide frames match the screenshots' real 2.2:1
-   ratio so nothing is cropped away; the parallax rides a gentle zoom. */
+   ratio and show the WHOLE page — no zoom, or the edges (titles, nav) get
+   cropped away. Only the 16/10 photo crops ride the parallax zoom. */
 function Shot({ img, alt, live, href, wide }) {
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
@@ -60,7 +61,7 @@ function Shot({ img, alt, live, href, wide }) {
         href={live || href}
         {...(live ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
         {live && <span className="live-chip"><i className="air-dot" />LIVE</span>}
-        <motion.img src={img} alt={alt} loading="lazy" style={{ y, scale: 1.1 }} />
+        <motion.img src={img} alt={alt} loading="lazy" style={wide ? undefined : { y, scale: 1.1 }} />
       </TiltCard>
     </div>
   );

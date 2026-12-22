@@ -4,10 +4,16 @@ import HighlightScroll from '@/components/HighlightScroll';
 import LinkRows from '@/components/LinkRows';
 import OnAir from '@/components/OnAir';
 import WorkRail from '@/components/WorkRail';
+import FeatureStory from '@/components/FeatureStory';
+import Story from '@/components/Story';
+import Counter from '@/components/Counter';
+import Reveal from '@/components/Reveal';
+import MarqueeBand from '@/components/MarqueeBand';
 import ServicesGiant from '@/components/ServicesGiant';
 import ServicesSticky from '@/components/ServicesSticky';
 import ProcessTeaser from '@/components/ProcessTeaser';
 import ContactCTA from '@/components/ContactCTA';
+import { SITE } from '@/data/site';
 
 export default function Home() {
   return (
@@ -26,11 +32,30 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <Story />
       <OnAir />
       <WorkRail />
+      <FeatureStory />
       <ServicesGiant />
       <ServicesSticky />
+      <section className="band tight">
+        <div className="wrap">
+          <div className="head">
+            <span className="tag">The numbers</span>
+            <h2>Proof, not promises.</h2>
+          </div>
+          <div className="stats">
+            {SITE.stats.map((s, i) => (
+              <Reveal as="div" className="stat" key={s.label} delay={i * 0.08}>
+                <Counter n={s.n} pre={s.pre} suf={s.suf} />
+                <span>{s.label}</span>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
       <ProcessTeaser />
+      <MarqueeBand words={['Build', 'Grow', 'Manage', 'Go global']} alt />
       <ContactCTA />
     </main>
   );

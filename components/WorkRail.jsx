@@ -13,7 +13,7 @@ const CASES = [
   { n: 'N°02', k: 'URL shortener', t: 'redacted', d: 'Link shortening with expiry, passwords and an API. Next.js build.', img: '/assets/previews/redacted.jpg', live: 'https://redacted' },
   { n: 'N°03', k: 'AI search', t: 'redacted', d: 'Scores how often AI engines recommend a brand. Next.js build with motion.', img: '/assets/previews/redacted.jpg', live: 'https://redacted' },
   { n: 'N°04', k: 'Hospitality', t: "redacted Seafood", d: 'Ordering site for a takeaway. Web build with live menu.', img: '/assets/previews/redacted-seafood.jpg', live: 'https://redacted.com' },
-  { n: 'N°05', k: 'E-commerce', t: 'Shopify builds', d: 'Stores with multi-currency checkout and international shipping.', img: '/assets/photos/work-shopify.jpg', href: '/work', crop: true }
+  { n: 'N°05', k: 'E-commerce', t: 'Shopify builds', d: 'Stores with multi-currency checkout and international shipping.', img: '/assets/photos/shopify.jpg', href: '/work', crop: true }
 ];
 
 /* Ditto of Reflekt's "Selected work & explorations": the section pins and the
