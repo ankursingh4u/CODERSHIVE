@@ -7,3 +7,6 @@ out
 # user-uploaded gallery images (managed by /admin, persisted on the server)
 public/uploads/*
 !public/uploads/.gitkeep
+
+# runtime gallery uploads + metadata (persistent volume in production)
+/storage

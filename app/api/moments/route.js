@@ -2,21 +2,31 @@ import { promises as fs } from 'fs';
 import path from 'path';
 
 /* Gallery CMS backend: list is public, writes need the admin key.
- * Images land in /public/uploads, metadata in data/moments.json.
+ * Everything lives under /storage (a persistent volume in production):
+ * images in storage/uploads — served by app/uploads/[name]/route.js, because
+ * Next only serves public/ files that existed at build time — and metadata in
+ * storage/moments.json, seeded from data/moments.json on first run.
  * Set ADMIN_KEY in .env.local (falls back to a dev default). */
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-const DATA = path.join(process.cwd(), 'data', 'moments.json');
-const UPLOADS = path.join(process.cwd(), 'public', 'uploads');
+const STORE = path.join(process.cwd(), 'storage');
+const DATA = path.join(STORE, 'moments.json');
+const SEED = path.join(process.cwd(), 'data', 'moments.json');
+const UPLOADS = path.join(STORE, 'uploads');
 const KEY = process.env.ADMIN_KEY || 'hive-admin-2026';
 const EXTS = ['jpg', 'jpeg', 'png', 'webp', 'gif'];
 
 async function readAll() {
-  try { return JSON.parse(await fs.readFile(DATA, 'utf8')); } catch { return []; }
+  try { return JSON.parse(await fs.readFile(DATA, 'utf8')); }
+  catch {
+    // fresh volume: fall back to the seed shipped in the repo
+    try { return JSON.parse(await fs.readFile(SEED, 'utf8')); } catch { return []; }
+  }
 }
 async function writeAll(list) {
+  await fs.mkdir(STORE, { recursive: true });
   await fs.writeFile(DATA, JSON.stringify(list, null, 2));
 }
 const authed = (req) => req.headers.get('x-admin-key') === KEY;
@@ -32,7 +42,7 @@ async function saveImage(file, id) {
 }
 async function removeImage(img) {
   if (!img?.startsWith('/uploads/')) return; // never touch seeded gallery assets
-  try { await fs.unlink(path.join(process.cwd(), 'public', img)); } catch {}
+  try { await fs.unlink(path.join(UPLOADS, path.basename(img))); } catch {}
 }
 
 export async function GET() {
