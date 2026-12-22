@@ -24,7 +24,7 @@ export default function Footer() {
             <Link href="/terms">Terms and conditions</Link>
             <Link href="/refund">Refund policy</Link>
             <Link href="/privacy">Privacy policy</Link></div>
-          <div><b>Follow</b><a href="https://www.instagram.com/codershive/">Instagram</a></div>
+          <div><b>Follow</b><a href="https://www.instagram.com/codershive.in/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
         </div>
       </div>
       <div className="wrap">

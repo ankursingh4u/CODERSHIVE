@@ -506,8 +506,9 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box
 .cols{display:flex;flex-wrap:wrap;gap:48px}
 .cols div{display:grid;gap:10px;align-content:start}
 .cols b{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:rgba(236,213,214,.55)}
-.cols a{color:rgba(236,213,214,.85);text-decoration:none;transition:color .2s}
+.cols a{color:rgba(236,213,214,.85);text-decoration:none;transition:color .12s}
 .cols a:hover{color:#fff}
+.cols a:active,.links a:active,.ccta-links a:active{opacity:.55}
 .foot-giant{font:700 clamp(64px,15.5vw,250px)/0.92 var(--display);letter-spacing:-.045em;color:var(--rose);
   white-space:nowrap;margin:clamp(36px,7vw,80px) 0 0;user-select:none}
 .foot-giant i{font-style:normal;color:var(--air)}

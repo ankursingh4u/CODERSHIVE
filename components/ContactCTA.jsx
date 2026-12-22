@@ -19,7 +19,7 @@ export default function ContactCTA() {
         <div className="ccta-links">
           <a href={`tel:${SITE.contact.phoneHref}`}>BOOK A 30 MINUTE CALL <i>↗</i></a>
           <a href={`mailto:${SITE.contact.email}`}>EMAIL US <i>↗</i></a>
-          <a href="https://www.instagram.com/codershive/">INSTAGRAM <i>↗</i></a>
+          <a href="https://www.instagram.com/codershive.in/" target="_blank" rel="noopener noreferrer">INSTAGRAM <i>↗</i></a>
         </div>
       </div>
     </section>

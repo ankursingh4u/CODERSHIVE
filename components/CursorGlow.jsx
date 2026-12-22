@@ -28,9 +28,9 @@ export default function CursorGlow() {
       dot.style.opacity = '0'; ring.style.opacity = '0';
     }
     function frame() {
-      rx += (x - rx) * 0.16;
-      ry += (y - ry) * 0.16;
-      s += ((hot ? 1.8 : 1) - s) * 0.18;
+      rx += (x - rx) * 0.26;
+      ry += (y - ry) * 0.26;
+      s += ((hot ? 1.8 : 1) - s) * 0.26;
       dot.style.transform = `translate(${x}px,${y}px)`;
       ring.style.transform = `translate(${rx}px,${ry}px) scale(${s.toFixed(3)})`;
       raf = requestAnimationFrame(frame);
