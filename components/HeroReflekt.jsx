@@ -4,6 +4,14 @@ import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 
 const EASE = [0.65, 0, 0.15, 1];
 
+/* rising dust embers — fixed values so the server and client render the same */
+const DUST = [
+  { l: 6, d: 13, w: 0 }, { l: 14, d: 17, w: 4 }, { l: 23, d: 11, w: 8 },
+  { l: 31, d: 19, w: 2 }, { l: 42, d: 14, w: 6 }, { l: 51, d: 21, w: 10 },
+  { l: 58, d: 12, w: 3 }, { l: 66, d: 18, w: 7 }, { l: 74, d: 15, w: 1 },
+  { l: 81, d: 20, w: 9 }, { l: 89, d: 13, w: 5 }, { l: 95, d: 16, w: 11 }
+];
+
 /* Ditto of Reflekt's home hero: near-black stage, a giant ghosted wordmark,
    and the glass tile that genuinely MAGNIFIES the letters passing beneath it —
    a scaled bright clone of the wordmark clipped inside the tile, with a glint
@@ -55,6 +63,16 @@ export default function HeroReflekt() {
 
   return (
     <section ref={ref} className={`rhero ${tone}`} onPointerMove={onMove} onPointerLeave={onLeave}>
+      {/* ambient set dressing: two drifting colour washes + rising dust embers */}
+      <div className="rhero-fx" aria-hidden="true">
+        <i className="rhero-aur a" />
+        <i className="rhero-aur b" />
+        <span className="rhero-dust">
+          {DUST.map((p, i) => (
+            <i key={i} style={{ left: p.l + '%', animationDuration: p.d + 's', animationDelay: -p.w + 's' }} />
+          ))}
+        </span>
+      </div>
       <div className="rhero-in wrap">
         <motion.p className="rhero-blurb" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.15, ease: EASE }}>

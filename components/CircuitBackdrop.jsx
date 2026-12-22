@@ -84,8 +84,20 @@ export default function CircuitBackdrop() {
     let velocity = 0;   // smoothed |px per frame|
     let energy = 0;     // 0..1, decays back to rest when scrolling stops
 
+    // Pointer torch: traces and pulses brighten near the cursor.
+    let px = -1e4;
+    let py = -1e4;
+
     function onScroll() {
       scrollY = window.scrollY;
+    }
+    function onPointer(e) {
+      px = e.clientX;
+      py = e.clientY;
+    }
+    function onPointerGone() {
+      px = -1e4;
+      py = -1e4;
     }
 
     function build() {
@@ -181,19 +193,32 @@ export default function CircuitBackdrop() {
       const nodeA = 0.05 + energy * 0.05;
       drawStatic(lineA, nodeA);
 
+      // soft torch wash under the cursor so the lattice feels lit, not flat
+      if (px > -1e3) {
+        const g = ctx.createRadialGradient(px, py - drift, 0, px, py - drift, 240);
+        g.addColorStop(0, `rgba(${RED},0.045)`);
+        g.addColorStop(1, `rgba(${RED},0)`);
+        ctx.fillStyle = g;
+        ctx.fillRect(px - 240, py - drift - 240, 480, 480);
+      }
+
       for (const tr of traces) {
         const head = (tr.offset + clock * tr.speed) % (tr.total + PULSE_LEN * 2);
         const tail = head - PULSE_LEN;
         if (head <= 0 || tail >= tr.total) continue;
         const path = subPath(tr.pts, tr.cum, Math.max(0, tail), Math.min(tr.total, head));
         const base = tr.red ? RED : NAVY;
-        const boost = energy * 0.3;
-        strokePath(path, `rgba(${base},${0.05 + boost * 0.12})`, 3.5 + energy * 1.4);   // soft halo
-        strokePath(path, `rgba(${base},${0.16 + boost * 0.3})`, 1.2 + energy * 0.5);    // bright core
 
         const tip = pointAt(tr.pts, tr.cum, Math.min(tr.total, head));
+        // pulses passing near the cursor flare up
+        const near = Math.max(0, 1 - Math.hypot(tip.x - px, tip.y + drift - py) / 260);
+        const boost = energy * 0.3 + near * 0.5;
+
+        strokePath(path, `rgba(${base},${0.05 + boost * 0.12})`, 3.5 + energy * 1.4 + near * 2);   // soft halo
+        strokePath(path, `rgba(${base},${0.16 + boost * 0.3})`, 1.2 + energy * 0.5 + near * 0.6);  // bright core
+
         ctx.beginPath();
-        ctx.arc(tip.x, tip.y, 2.2 + energy * 1.4, 0, Math.PI * 2);
+        ctx.arc(tip.x, tip.y, 2.2 + energy * 1.4 + near * 1.6, 0, Math.PI * 2);
         ctx.fillStyle = `rgba(${base},${0.22 + boost * 0.35})`;
         ctx.fill();
       }
@@ -235,12 +260,16 @@ export default function CircuitBackdrop() {
 
     window.addEventListener('resize', onResize);
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('pointermove', onPointer, { passive: true });
+    document.documentElement.addEventListener('pointerleave', onPointerGone);
     document.addEventListener('visibilitychange', onVisibility);
     return () => {
       running = false;
       stop();
       window.removeEventListener('resize', onResize);
       window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('pointermove', onPointer);
+      document.documentElement.removeEventListener('pointerleave', onPointerGone);
       document.removeEventListener('visibilitychange', onVisibility);
     };
   }, []);

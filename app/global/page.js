@@ -14,7 +14,7 @@ export default function GlobalPage() {
         eyebrow="Go global"
         ghost="Global"
         title="Take your Indian business global."
-        lede="Incorporation, banking, payments and marketing in four markets — handled as one project, with compliance built in."
+        lede="Incorporation, banking, payments and marketing in four markets — handled as one project, with compliance built in. Never sold online before? Even better: you keep making the product, we run the selling."
       />
       <Global />
       <NextStep

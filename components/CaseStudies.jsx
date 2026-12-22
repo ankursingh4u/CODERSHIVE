@@ -8,32 +8,39 @@ const EASE = [0.65, 0, 0.15, 1];
 
 const CASES = [
   {
-    n: 'N°01', k: 'GLOBAL EXPANSION', t: 'D2C brand expansion to the US market',
+    n: 'N°01', k: 'OFFLINE TO GLOBAL', t: 'redacted',
+    d: 'A village workshop making handcrafted cow-dung pooja products with 38 women artisans. They focus entirely on quality and manufacturing; we run everything else — the store, brand, payments, logistics and the route into international markets.',
+    chips: ['SHOPIFY BUILD', 'BRAND & PACKAGING', 'MANAGED GLOBAL SALES'],
+    m: [['38', 'women artisans behind it'], ['100%', 'of sales run by us'], ['Global', 'markets on the roadmap']],
+    img: '/assets/photos/redacted.png', live: 'https://redacted.in'
+  },
+  {
+    n: 'N°02', k: 'GLOBAL EXPANSION', t: 'D2C brand expansion to the US market',
     d: 'Delaware incorporation, Stripe payments and a localized marketing plan for an Indian D2C brand.',
     chips: ['INCORPORATION', 'STRIPE', 'GTM PLAN'],
     m: [['200%', 'revenue growth'], ['50K+', 'US customers'], ['3 months', 'to launch']],
     href: '/global'
   },
   {
-    n: 'N°02', k: 'URL SHORTENER', t: 'redacted',
+    n: 'N°03', k: 'URL SHORTENER', t: 'redacted',
     d: 'Link shortening with custom expiry, password protection, a personal dashboard and an API for developers. Our own product, live.',
     chips: ['LIVE PRODUCT', 'NEXT.JS', 'API'],
     img: '/assets/previews/redacted.jpg', live: 'https://redacted'
   },
   {
-    n: 'N°03', k: 'AI SEARCH', t: 'redacted',
+    n: 'N°04', k: 'AI SEARCH', t: 'redacted',
     d: 'Scores how often ChatGPT, Gemini and other AI engines recommend a brand, and closes the gaps with AI-optimized content.',
     chips: ['LIVE PRODUCT', 'NEXT.JS', 'MOTION'],
     img: '/assets/previews/redacted.jpg', live: 'https://redacted'
   },
   {
-    n: 'N°04', k: 'HOSPITALITY', t: "redacted Seafood & Takeaway",
+    n: 'N°05', k: 'HOSPITALITY', t: "redacted Seafood & Takeaway",
     d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand that smells like the ocean.',
     chips: ['CLIENT SITE', 'LIVE MENU', 'WEB BUILD'],
     img: '/assets/previews/redacted-seafood.jpg', live: 'https://redacted.com'
   },
   {
-    n: 'N°05', k: 'E-COMMERCE', t: 'Shopify apps and stores',
+    n: 'N°06', k: 'E-COMMERCE', t: 'Shopify apps and stores',
     d: 'Custom Shopify apps and stores with multi-currency checkout and international shipping for brands selling abroad.',
     chips: ['SHOPIFY', 'MULTI-CURRENCY', 'GLOBAL-E'],
     img: '/assets/photos/work-shopify.jpg', href: '/services'
