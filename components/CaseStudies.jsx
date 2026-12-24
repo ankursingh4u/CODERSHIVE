@@ -23,15 +23,15 @@ const CASES = [
   },
   {
     n: 'N°03', k: 'URL SHORTENER', t: 'redacted',
-    d: 'Link shortening with custom expiry, password protection, a personal dashboard and an API for developers. Our own product, live.',
-    chips: ['LIVE PRODUCT', 'NEXT.JS', 'API'],
-    img: '/assets/previews/redacted.jpg', live: 'https://redacted'
+    d: 'Link shortening with custom expiry, password protection, a personal dashboard and an API for developers. Built and run in-house.',
+    chips: ['OWN PRODUCT', 'NEXT.JS', 'API'],
+    img: '/assets/previews/redacted.jpg', href: '/products'
   },
   {
     n: 'N°04', k: 'AI SEARCH', t: 'redacted',
     d: 'Scores how often ChatGPT, Gemini and other AI engines recommend a brand, and closes the gaps with AI-optimized content.',
-    chips: ['LIVE PRODUCT', 'NEXT.JS', 'MOTION'],
-    img: '/assets/previews/redacted.jpg', live: 'https://redacted'
+    chips: ['OWN PRODUCT', 'NEXT.JS', 'MOTION'],
+    img: '/assets/previews/redacted.jpg', href: '/products'
   },
   {
     n: 'N°05', k: 'HOSPITALITY', t: "redacted Seafood & Takeaway",

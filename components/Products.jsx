@@ -50,7 +50,7 @@ export default function Products() {
                     {p.url && p.img && <span className="live-chip"><i className="air-dot" />LIVE</span>}
                     <div className="dots">
                       <i /><i /><i />
-                      <span className="dots-url">{(p.url || '').replace(/^https?:\/\//, '')}</span>
+                      <span className="dots-url">{(p.url || p.name).replace(/^https?:\/\//, '')}</span>
                     </div>
                     {p.img ? <img src={p.img} alt={`${p.name} live site screenshot`} loading="lazy" /> : Mock && <Mock />}
                   </div>
@@ -59,7 +59,7 @@ export default function Products() {
             );
           })}
         </div>
-        <p className="note">Most screens are live screenshots of the real product. Where a live preview wasn&apos;t available, we show a simplified illustration instead. Visit the live site link on each card to see the real thing.</p>
+        <p className="note">Most screens are real screenshots of the product. Where a preview wasn&apos;t available, we show a simplified illustration instead. Want a closer look? Request a demo and we&apos;ll walk you through it.</p>
       </div>
     </section>
   );
