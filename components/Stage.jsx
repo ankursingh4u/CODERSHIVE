@@ -56,12 +56,12 @@ export default function Stage() {
           transition={{ duration: 1.1, ease: [0.65, 0, 0.15, 1] }}>
           <div className="stage-screen">
             <span className="stage-live"><i className="air-dot" />LIVE</span>
-            <span className="stage-tag">redacted</span>
-            <Image src="/assets/previews/redacted.jpg" alt="redacted — URL shortener built by CodersHive"
+            <span className="stage-tag">redacted.COM</span>
+            <Image src="/assets/previews/redacted-seafood.jpg" alt="redacted Seafood & Takeaway — ordering site built by CodersHive"
               width={1464} height={658} />
           </div>
           <div className="stage-reflection" aria-hidden="true">
-            <Image src="/assets/previews/redacted.jpg" alt="" width={1464} height={658} />
+            <Image src="/assets/previews/redacted-seafood.jpg" alt="" width={1464} height={658} />
           </div>
         </motion.div>
 

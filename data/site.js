@@ -78,12 +78,6 @@ export const SITE = {
   // ui: illustrated fallback screen (crm | links | seo | news | menu) used only when img is not set
   // img: a real screenshot of the live product, shown in the browser-frame mockup instead of the illustration
   products: [
-    { name: 'redacted', kind: 'URL shortener', ui: 'links', img: '/assets/previews/redacted.jpg',
-      d: 'Cuts long links down to short, trackable ones, with expiry and password protection built in.',
-      f: ['Custom expiry from 10 minutes to 30 days', 'Password-protected links', 'Personal link dashboard', 'API access for developers'] },
-    { name: 'redacted', kind: 'AI search visibility', ui: 'seo', img: '/assets/previews/redacted.jpg',
-      d: 'Scores how often ChatGPT, Gemini and other AI engines recommend your brand, and closes the gaps.',
-      f: ['Visibility score against named competitors', 'Finds the third-party sources AI trusts', 'AI-optimized content, published to WordPress', 'Fix plans ranked by impact and effort'] },
     { name: 'redacted', kind: 'News aggregator', ui: 'news',
       d: 'Curates and ranks the stories worth your attention from the sources you choose to trust.',
       f: ['Personalized topic feed', 'Source curation and ranking', 'Save and share favorites', 'Daily digest delivery'] },
@@ -108,9 +102,7 @@ export const SITE = {
       m: [['38', 'women artisans'], ['100%', 'of sales run by us'], ['Global', 'markets on the roadmap']], photo: '/assets/photos/redacted.png' },
     { t: 'D2C brand expansion to the US market', tag: 'Global expansion', d: 'Delaware incorporation, Stripe payments and a localized marketing plan for an Indian D2C brand.',
       m: [['200%', 'revenue growth'], ['50K+', 'US customers'], ['3 months', 'to launch']] },
-    { t: "redacted Seafood & Takeaway", tag: 'Client website', d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch.', m: [['Live', 'and taking orders'], ['1 team', 'design to launch']], photo: '/assets/previews/redacted-seafood.jpg' },
-    { t: 'redacted', tag: 'Own product', d: 'URL shortener with custom expiry, password protection and a developer API, built and run in-house.', m: [['Live', 'in production'], ['API', 'for developers']], photo: '/assets/previews/redacted.jpg' },
-    { t: 'redacted', tag: 'Own product', d: 'Scores how often AI engines recommend a brand, and closes the gaps with AI-optimized content.', m: [['In-house', 'built and run'], ['AI', 'search visibility']], photo: '/assets/previews/redacted.jpg' }
+    { t: "redacted Seafood & Takeaway", tag: 'Client website', d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch.', m: [['Live', 'and taking orders'], ['1 team', 'design to launch']], photo: '/assets/previews/redacted-seafood.jpg' }
   ],
 
   markets: [
