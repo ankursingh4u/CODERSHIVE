@@ -812,15 +812,16 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:#e8e8ea}
 .stage-playlist li.on{color:var(--ink)}
 .stage-shot{position:relative;width:min(620px,74%);margin:0 auto;z-index:2}
 .stage-screen{position:relative;border-radius:10px;overflow:hidden;border:1px solid rgba(11,11,12,.3);
-  box-shadow:0 60px 110px -44px rgba(11,11,12,.6)}
-.stage-screen img{width:100%;height:auto;display:block}
+  box-shadow:0 60px 110px -44px rgba(11,11,12,.6);aspect-ratio:1464/658}
+.stage-screen img{width:100%;height:100%;object-fit:cover;display:block}
 .stage-live,.stage-tag{position:absolute;top:10px;z-index:2;display:inline-flex;align-items:center;gap:6px;
   font:500 10px var(--mono);letter-spacing:.14em;color:#fff;background:rgba(11,11,12,.55);padding:4px 9px;border-radius:4px}
 .stage-live{left:12px}
 .stage-tag{right:12px}
 .stage-reflection{margin-top:4px;border-radius:10px;overflow:hidden;transform:scaleY(-1);opacity:.16;filter:blur(1.2px);
   -webkit-mask-image:linear-gradient(0deg,#000 10%,transparent 60%);mask-image:linear-gradient(0deg,#000 10%,transparent 60%)}
-.stage-reflection img{width:100%;height:auto;display:block}
+.stage-reflection{aspect-ratio:1464/658}
+.stage-reflection img{width:100%;height:100%;object-fit:cover;display:block}
 .stage-blurb{margin:0 clamp(18px,4vw,52px) 0 auto;max-width:46ch;
   font:400 11px/1.95 var(--mono);letter-spacing:.06em;color:var(--muted)}
 @media (max-width:900px){
@@ -843,8 +844,10 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:#e8e8ea}
 .rail-n{font:400 11px var(--mono);letter-spacing:.12em;color:var(--muted)}
 .rail-shot{display:block;border-radius:8px;overflow:hidden;border:1px solid rgba(11,11,12,.22);
   box-shadow:0 46px 90px -44px rgba(11,11,12,.5)}
-/* previews are ~2.2:1 — show the whole screenshot, never crop the sides */
-.rail-shot img{width:100%;height:auto;display:block;transition:transform .7s var(--ease)}
+/* every rail card holds the same wide frame; photos crop to fit so captions
+   always stay on screen regardless of the source image's ratio */
+.rail-shot{aspect-ratio:1464/658}
+.rail-shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s var(--ease)}
 /* portrait photos opt into a fixed landscape crop instead */
 .rail-shot.crop{aspect-ratio:16/10}
 .rail-shot.crop img{height:100%;object-fit:cover;object-position:top}
