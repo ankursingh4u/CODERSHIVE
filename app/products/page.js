@@ -7,7 +7,7 @@ import NextStep from '@/components/NextStep';
 
 export const metadata = {
   title: 'Products | CodersHive',
-  description: 'Software we build and run ourselves: a URL shortener, an AI search visibility platform, redacted, Codershive Work, and client products.'
+  description: 'Software we build and run ourselves: a URL shortener, an AI search visibility platform, a news aggregator, a CRM, and client builds.'
 };
 
 export default function ProductsPage() {
@@ -18,7 +18,7 @@ export default function ProductsPage() {
         title="Software we run ourselves."
         lede="We do not only build for clients. These are our own products — the same stack, the same standards, shipped and maintained in public."
       />
-      <MarqueeBand words={['URL shortener', 'AI search', 'redacted', 'Codershive Work', "redacted Seafood"]} />
+      <MarqueeBand words={['URL shortener', 'AI search', 'News aggregator', 'CRM', 'Client builds']} />
       <section className="band tight intro-band">
         <div className="wrap intro-grid">
           <span className="intro-k"><i />Proof</span>

@@ -59,7 +59,7 @@ export default function Products() {
             );
           })}
         </div>
-        <p className="note">Some product names are withheld under confidentiality agreements, and their screens are shown as simplified illustrations. Want a closer look? Request a demo and we&apos;ll walk you through it.</p>
+        <p className="note">Product and client names are withheld under confidentiality agreements, so screens are shown as simplified illustrations. Want a closer look? Request a demo and we&apos;ll walk you through it.</p>
       </div>
     </section>
   );
