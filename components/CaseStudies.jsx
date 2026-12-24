@@ -22,13 +22,25 @@ const CASES = [
     href: '/global'
   },
   {
-    n: 'N°03', k: 'HOSPITALITY', t: "redacted Seafood & Takeaway",
+    n: 'N°03', k: 'URL SHORTENER', t: 'Link shortening platform',
+    d: 'Link shortening with custom expiry, password protection, a personal dashboard and an API for developers. Built and run in-house; the product name is withheld for confidentiality.',
+    chips: ['OWN PRODUCT', 'NEXT.JS', 'API'],
+    href: '/products'
+  },
+  {
+    n: 'N°04', k: 'AI SEARCH', t: 'AI search visibility platform',
+    d: 'Scores how often ChatGPT, Gemini and other AI engines recommend a brand, and closes the gaps with AI-optimized content. Name withheld for confidentiality.',
+    chips: ['OWN PRODUCT', 'NEXT.JS', 'MOTION'],
+    href: '/products'
+  },
+  {
+    n: 'N°05', k: 'HOSPITALITY', t: "redacted Seafood & Takeaway",
     d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand that smells like the ocean.',
     chips: ['CLIENT SITE', 'LIVE MENU', 'WEB BUILD'],
     img: '/assets/previews/redacted-seafood.jpg', live: 'https://redacted.com'
   },
   {
-    n: 'N°04', k: 'E-COMMERCE', t: 'Shopify apps and stores',
+    n: 'N°06', k: 'E-COMMERCE', t: 'Shopify apps and stores',
     d: 'Custom Shopify apps and stores with multi-currency checkout and international shipping for brands selling abroad.',
     chips: ['SHOPIFY', 'MULTI-CURRENCY', 'GLOBAL-E'],
     img: '/assets/photos/shopify.jpg', href: '/services'

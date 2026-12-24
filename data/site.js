@@ -78,6 +78,12 @@ export const SITE = {
   // ui: illustrated fallback screen (crm | links | seo | news | menu) used only when img is not set
   // img: a real screenshot of the live product, shown in the browser-frame mockup instead of the illustration
   products: [
+    { name: 'Link shortening platform', kind: 'URL shortener', ui: 'links',
+      d: 'Cuts long links down to short, trackable ones, with expiry and password protection built in. In production; name withheld for confidentiality.',
+      f: ['Custom expiry from 10 minutes to 30 days', 'Password-protected links', 'Personal link dashboard', 'API access for developers'] },
+    { name: 'AI search visibility platform', kind: 'AI search', ui: 'seo',
+      d: 'Scores how often ChatGPT, Gemini and other AI engines recommend a brand, and closes the gaps. In production; name withheld for confidentiality.',
+      f: ['Visibility score against named competitors', 'Finds the third-party sources AI trusts', 'AI-optimized content, published to WordPress', 'Fix plans ranked by impact and effort'] },
     { name: 'redacted', kind: 'News aggregator', ui: 'news',
       d: 'Curates and ranks the stories worth your attention from the sources you choose to trust.',
       f: ['Personalized topic feed', 'Source curation and ranking', 'Save and share favorites', 'Daily digest delivery'] },
