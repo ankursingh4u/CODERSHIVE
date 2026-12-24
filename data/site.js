@@ -104,11 +104,11 @@ export const SITE = {
   ],
 
   work: [
-    { t: 'redacted — a village workshop selling to the world', tag: 'Offline to global', d: 'Handcrafted cow-dung pooja products made by 38 village women artisans. They focus on quality and manufacturing; we run the store, brand, payments, logistics and the push into international markets.',
-      m: [['38', 'women artisans'], ['100%', 'of sales run by us'], ['Global', 'markets on the roadmap']], photo: '/assets/photos/redacted.png' },
+    { t: 'A village workshop selling to the world', tag: 'Offline to global', d: 'Handcrafted pooja products made by 38 village women artisans. They focus on quality and manufacturing; we run the store, brand, payments, logistics and the push into international markets. Brand name withheld for client privacy.',
+      m: [['38', 'women artisans'], ['100%', 'of sales run by us'], ['Global', 'markets on the roadmap']], photo: '/assets/photos/process-discover.jpg' },
     { t: 'D2C brand expansion to the US market', tag: 'Global expansion', d: 'Delaware incorporation, Stripe payments and a localized marketing plan for an Indian D2C brand.',
       m: [['200%', 'revenue growth'], ['50K+', 'US customers'], ['3 months', 'to launch']] },
-    { t: "redacted Seafood & Takeaway", tag: 'Client website', d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch.', m: [['Live', 'and taking orders'], ['1 team', 'design to launch']], photo: '/assets/previews/redacted-seafood.jpg' }
+    { t: 'Takeaway restaurant website', tag: 'Client website', d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch. Client name withheld for privacy.', m: [['Live', 'and taking orders'], ['1 team', 'design to launch']], photo: '/assets/photos/process-build.jpg' }
   ],
 
   markets: [

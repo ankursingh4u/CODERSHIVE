@@ -8,11 +8,11 @@ const EASE = [0.65, 0, 0.15, 1];
 
 const CASES = [
   {
-    n: 'N°01', k: 'OFFLINE TO GLOBAL', t: 'redacted',
-    d: 'A village workshop making handcrafted cow-dung pooja products with 38 women artisans. They focus entirely on quality and manufacturing; we run everything else — the store, brand, payments, logistics and the route into international markets.',
+    n: 'N°01', k: 'OFFLINE TO GLOBAL', t: 'A village workshop selling to the world',
+    d: 'A village workshop making handcrafted pooja products with 38 women artisans. They focus entirely on quality and manufacturing; we run everything else — the store, brand, payments, logistics and the route into international markets. Brand name withheld for client privacy.',
     chips: ['SHOPIFY BUILD', 'BRAND & PACKAGING', 'MANAGED GLOBAL SALES'],
     m: [['38', 'women artisans behind it'], ['100%', 'of sales run by us'], ['Global', 'markets on the roadmap']],
-    img: '/assets/photos/redacted.png', live: 'https://redacted.in'
+    img: '/assets/photos/process-discover.jpg', href: '/global'
   },
   {
     n: 'N°02', k: 'GLOBAL EXPANSION', t: 'D2C brand expansion to the US market',
@@ -34,10 +34,10 @@ const CASES = [
     href: '/products'
   },
   {
-    n: 'N°05', k: 'HOSPITALITY', t: "redacted Seafood & Takeaway",
-    d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand that smells like the ocean.',
+    n: 'N°05', k: 'HOSPITALITY', t: 'Takeaway restaurant website',
+    d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch. Client name withheld for privacy.',
     chips: ['CLIENT SITE', 'LIVE MENU', 'WEB BUILD'],
-    img: '/assets/previews/redacted-seafood.jpg', live: 'https://redacted.com'
+    href: '/services'
   },
   {
     n: 'N°06', k: 'E-COMMERCE', t: 'Shopify apps and stores',
