@@ -9,7 +9,7 @@ import TiltCard from './TiltCard';
 gsap.registerPlugin(ScrollTrigger);
 
 const CASES = [
-  { n: 'N°01', k: 'Offline to global', t: 'Village workshop brand', d: 'Handmade pooja products from a village workshop. They make; we sell it to the world.', img: '/assets/photos/process-discover.jpg', href: '/global', crop: true },
+  { n: 'N°01', k: 'Offline to global', t: 'Village workshop brand', d: 'Handmade pooja products from a village workshop. They make; we sell it to the world.', img: '/assets/photos/process-discover.jpg', href: '/global' },
   { n: 'N°02', k: 'Hospitality', t: 'Takeaway ordering site', d: 'Ordering site for a takeaway. Web build with live menu.', img: '/assets/photos/process-build.jpg', href: '/work' },
   { n: 'N°03', k: 'E-commerce', t: 'Shopify builds', d: 'Stores with multi-currency checkout and international shipping.', img: '/assets/photos/shopify.jpg', href: '/work', crop: true }
 ];
