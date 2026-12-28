@@ -29,25 +29,39 @@ const CASES = [
     img: '/assets/photos/process-design.jpg', href: '/services'
   },
   {
-    n: 'N°04', k: 'URL SHORTENER', t: 'Link shortening platform',
+    n: 'N°04', k: 'GIFTING D2C', t: 'Jewellery and gifting brand store',
+    d: 'Online store for a demi-fine jewellery and gifting brand — necklaces, bangles, jhumkas and curated gift boxes. A Shopify build with signature gift packaging, shop-by-budget browsing and a WhatsApp gifting stylist. Brand name withheld for client privacy.',
+    chips: ['SHOPIFY BUILD', 'WHATSAPP STYLIST', 'GIFT PACKAGING'],
+    m: [['Live', 'and taking orders'], ['7-day', 'returns built in']],
+    img: '/assets/photos/process-launch.jpg', href: '/services'
+  },
+  {
+    n: 'N°05', k: 'E-COMMERCE', t: 'Lifestyle products store',
+    d: 'A multi-category store for everyday lifestyle and pet products. A Shopify build with cash on delivery across India, bundle offers and fast dispatch. Brand name withheld for client privacy.',
+    chips: ['SHOPIFY BUILD', 'COD PAN-INDIA', 'BUNDLE OFFERS'],
+    m: [['Live', 'and taking orders'], ['Pan-India', 'cash on delivery']],
+    img: '/assets/photos/process-build.jpg', href: '/services'
+  },
+  {
+    n: 'N°06', k: 'URL SHORTENER', t: 'Link shortening platform',
     d: 'Link shortening with custom expiry, password protection, a personal dashboard and an API for developers. Built and run in-house; the product name is withheld for confidentiality.',
     chips: ['OWN PRODUCT', 'NEXT.JS', 'API'],
     href: '/products'
   },
   {
-    n: 'N°05', k: 'AI SEARCH', t: 'AI search visibility platform',
+    n: 'N°07', k: 'AI SEARCH', t: 'AI search visibility platform',
     d: 'Scores how often ChatGPT, Gemini and other AI engines recommend a brand, and closes the gaps with AI-optimized content. Name withheld for confidentiality.',
     chips: ['OWN PRODUCT', 'NEXT.JS', 'MOTION'],
     href: '/products'
   },
   {
-    n: 'N°06', k: 'HOSPITALITY', t: 'Takeaway restaurant website',
+    n: 'N°08', k: 'HOSPITALITY', t: 'Takeaway restaurant website',
     d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch. Client name withheld for privacy.',
     chips: ['CLIENT SITE', 'LIVE MENU', 'WEB BUILD'],
     href: '/services'
   },
   {
-    n: 'N°07', k: 'E-COMMERCE', t: 'Shopify apps and stores',
+    n: 'N°09', k: 'E-COMMERCE', t: 'Shopify apps and stores',
     d: 'Custom Shopify apps and stores with multi-currency checkout and international shipping for brands selling abroad.',
     chips: ['SHOPIFY', 'MULTI-CURRENCY', 'GLOBAL-E'],
     img: '/assets/photos/shopify.jpg', href: '/services'
