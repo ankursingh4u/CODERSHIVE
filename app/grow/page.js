@@ -41,9 +41,11 @@ export default function GrowPage() {
             <p>Drag the line. Left is a phone photo. Right is our studio photo of the same product.</p>
           </div>
           <Reveal as="div">
-            <GrowCompare />
+            <GrowCompare
+              before="/assets/photos/grow-before-phone.jpg"
+              after="/assets/photos/grow-after-studio.jpg"
+            />
           </Reveal>
-          <p className="note">Real before-and-after photos from our studio will appear here. No stock photos, no AI.</p>
         </div>
       </section>
 
