@@ -18,6 +18,7 @@ export default function Footer() {
             <Link href="/work">Work</Link><Link href="/process">How we work</Link>
             <Link href="/careers">Careers</Link></div>
           <div><b>Explore</b>
+            <Link href="/grow">Grow your brand</Link>
             <Link href="/global">Go global</Link><Link href="/team">Team</Link>
             <Link href="/contact">Contact</Link></div>
           <div><b>Legal</b>

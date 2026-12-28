@@ -5,8 +5,8 @@ import { usePathname } from 'next/navigation';
 import Logo from './Logo';
 
 const LINKS = [
-  ['/services', 'Services'], ['/products', 'Products'], ['/work', 'Work'],
-  ['/global', 'Go global'], ['/team', 'Team']
+  ['/services', 'Services'], ['/grow', 'Grow your brand'], ['/products', 'Products'],
+  ['/work', 'Work'], ['/global', 'Go global'], ['/team', 'Team']
 ];
 
 export default function Nav() {
