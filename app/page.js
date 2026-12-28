@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import HeroReflekt from '@/components/HeroReflekt';
 import Stage from '@/components/Stage';
 import HighlightScroll from '@/components/HighlightScroll';
@@ -38,6 +39,19 @@ export default function Home() {
       <FeatureStory />
       <ServicesGiant />
       <ServicesSticky />
+      <section className="band tight">
+        <div className="wrap">
+          <Reveal as="div" className="nextstep">
+            <div>
+              <h2>You make the product. We sell it online.</h2>
+              <p>One page for small product sellers — jewellery, handmade goods, clothing — with no tech words on it.</p>
+            </div>
+            <div className="nextstep-cta">
+              <Link className="btn" href="/grow">Grow your brand</Link>
+            </div>
+          </Reveal>
+        </div>
+      </section>
       <section className="band tight">
         <div className="wrap">
           <div className="head">

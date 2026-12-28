@@ -64,6 +64,9 @@ export const SITE = {
     { g: 'grow', t: 'SEO management', d: 'Technical SEO, content and links that put you on the first page and keep you there.', i: 'search', size: 'w', visual: 'seo', photo: '/assets/photos/seo.jpg' },
     { g: 'grow', t: 'Digital marketing', d: 'Localized PPC, social campaigns and branding that turn visitors into customers.', i: 'mega', visual: 'ads' },
     { g: 'grow', t: 'Affiliate marketing', d: 'Affiliate programs with tracking, payouts and partners that sell for you.', i: 'link' },
+    { g: 'grow', t: 'Product photography', d: 'Studio photos of your products — shot, edited and ready for your store and your ads.', i: 'camera' },
+    { g: 'grow', t: 'Selling on marketplaces', d: 'Your products listed and selling on marketplaces like Etsy and Amazon, managed for you.', i: 'store' },
+    { g: 'grow', t: 'Growth research', d: 'We study your market and your competitors, and give you a clear plan for what to do next.', i: 'chart' },
     { g: 'grow', t: 'Global expansion', d: 'Company setup in the US, UK, UAE or Singapore, cross-border payments and compliance.', i: 'globe' },
     { g: 'manage', t: 'Help desk & IT support', d: 'Ticketing, remote and on-site troubleshooting, password resets and hardware fixes, with clear SLAs for response and resolution.', i: 'headset', size: 'w', visual: 'helpdesk' },
     { g: 'manage', t: 'Network & hardware management', d: 'Routers, Wi-Fi, VPNs, cabling and devices, kept patched across their full lifecycle.', i: 'router' },
@@ -102,6 +105,40 @@ export const SITE = {
     { t: 'Launch', d: 'Testing, security checks and a smooth release to web, App Store or Play Store.', photo: '/assets/photos/process-launch.jpg' },
     { t: 'Grow', d: 'SEO, marketing and ongoing support to bring users in and keep the product sharp.', viz: 'grow' }
   ],
+
+  // /grow — the page for small product sellers (jewellery, handmade, clothing).
+  // Simple English on purpose: short lines, no tech words, no invented numbers.
+  grow: {
+    whatsapp: {
+      number: '918279287761',
+      message: 'Hi CodersHive! I make products by hand and want to sell online. Can I show you my product?'
+    },
+    cards: [
+      { i: 'camera', t: 'Photo studio', d: 'Real product photos that make people want to buy.' },
+      { i: 'store', t: 'Store development', d: 'An online store with easy payment.' },
+      { i: 'search', t: 'SEO', d: 'Help people find you on Google.' },
+      { i: 'mega', t: 'Ads and marketing', d: 'Show your products to the right buyers.' },
+      { i: 'bag', t: 'More platforms', d: 'Sell on places like Etsy and Amazon too.' },
+      { i: 'chart', t: 'Growth research', d: 'Study your market and choose what to do next.' }
+    ],
+    steps: [
+      { t: 'Shoot', d: 'We photograph your products so they look their best.' },
+      { t: 'Build', d: 'We build your online store and set up payment.' },
+      { t: 'Launch', d: 'Your store goes live and starts taking orders.' },
+      { t: 'Grow', d: 'We bring buyers to you through Google and ads.' },
+      { t: 'Go global', d: 'We take your products to buyers in other countries.', href: '/global' }
+    ],
+    faq: [
+      { q: 'Do I need tech knowledge?',
+        a: 'No. You make the product. We handle everything online and explain it in plain words.' },
+      { q: 'Who owns the store?',
+        a: 'You do. The store, the name and every photo belong to you, always.' },
+      { q: 'What do you need from me?',
+        a: 'Your products, a little of your time, and the story behind what you make. We do the rest.' },
+      { q: 'Can you sell my products abroad?',
+        a: 'Yes. We set up selling to other countries, step by step.', link: ['/global', 'See how on our Go global page'] }
+    ]
+  },
 
   work: [
     { t: 'A village workshop selling to the world', tag: 'Offline to global', d: 'Handcrafted pooja products made by 38 village women artisans. They focus on quality and manufacturing; we run the store, brand, payments, logistics and the push into international markets. Brand name withheld for client privacy.',

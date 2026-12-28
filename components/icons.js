@@ -16,7 +16,10 @@ export const ICONS = {
   shield: 'M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z|M9 12l2 2 4-4',
   backup: 'M7 17a4.5 4.5 0 0 1-.5-9 5.5 5.5 0 0 1 10.6-1.8A4.5 4.5 0 0 1 17 17z|M12 11v7M9.5 15.5 12 18l2.5-2.5',
   key: 'M11 12 20 3M16 4l2.5 2.5M19 1l2.5 2.5',
-  report: 'M8 8h8M8 12h8M8 16h5'
+  report: 'M8 8h8M8 12h8M8 16h5',
+  camera: 'M8.5 6.5 10 4h4l1.5 2.5',
+  store: 'M4 9.5 5.5 4h13L20 9.5|M4 9.5a2.65 2.65 0 1 0 5.3 0a2.65 2.65 0 1 0 5.3 0a2.65 2.65 0 1 0 5.4 0|M5.5 12.5V20h13v-7.5|M10 20v-4.5h4V20',
+  chart: 'M4 20h16|M7 16.5v-5M12 16.5V7M17 16.5V9.5'
 };
 
 export const ICON_SHAPES = {
@@ -31,7 +34,8 @@ export const ICON_SHAPES = {
   router: { rect: { x: 3, y: 9, width: 18, height: 7, rx: 2 } },
   radar: { circles: [{ cx: 12, cy: 12, r: 9 }, { cx: 12, cy: 12, r: 5 }] },
   key: { circle: { cx: 8, cy: 15, r: 4 } },
-  report: { rect: { x: 4, y: 3, width: 16, height: 18, rx: 2 } }
+  report: { rect: { x: 4, y: 3, width: 16, height: 18, rx: 2 } },
+  camera: { rect: { x: 2.5, y: 6.5, width: 19, height: 14, rx: 2.5 }, circle: { cx: 12, cy: 13.5, r: 4 } }
 };
 
 export function Icon({ name, className = 'ico' }) {

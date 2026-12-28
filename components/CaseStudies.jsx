@@ -22,25 +22,32 @@ const CASES = [
     href: '/global'
   },
   {
-    n: 'N°03', k: 'URL SHORTENER', t: 'Link shortening platform',
+    n: 'N°03', k: 'D2C FASHION', t: 'Ethnic wear brand online store',
+    d: 'Online store for a women’s ethnic wear label — kurtis, kurti sets and sarees handcrafted by Indian artisans. A Shopify build with cash on delivery, nationwide shipping and easy exchanges. Brand name withheld for client privacy.',
+    chips: ['SHOPIFY BUILD', 'COD & EXCHANGES', 'HANDCRAFTED RANGE'],
+    m: [['Live', 'and taking orders'], ['Pan-India', 'shipping built in']],
+    img: '/assets/photos/process-design.jpg', href: '/services'
+  },
+  {
+    n: 'N°04', k: 'URL SHORTENER', t: 'Link shortening platform',
     d: 'Link shortening with custom expiry, password protection, a personal dashboard and an API for developers. Built and run in-house; the product name is withheld for confidentiality.',
     chips: ['OWN PRODUCT', 'NEXT.JS', 'API'],
     href: '/products'
   },
   {
-    n: 'N°04', k: 'AI SEARCH', t: 'AI search visibility platform',
+    n: 'N°05', k: 'AI SEARCH', t: 'AI search visibility platform',
     d: 'Scores how often ChatGPT, Gemini and other AI engines recommend a brand, and closes the gaps with AI-optimized content. Name withheld for confidentiality.',
     chips: ['OWN PRODUCT', 'NEXT.JS', 'MOTION'],
     href: '/products'
   },
   {
-    n: 'N°05', k: 'HOSPITALITY', t: 'Takeaway restaurant website',
+    n: 'N°06', k: 'HOSPITALITY', t: 'Takeaway restaurant website',
     d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch. Client name withheld for privacy.',
     chips: ['CLIENT SITE', 'LIVE MENU', 'WEB BUILD'],
     href: '/services'
   },
   {
-    n: 'N°06', k: 'E-COMMERCE', t: 'Shopify apps and stores',
+    n: 'N°07', k: 'E-COMMERCE', t: 'Shopify apps and stores',
     d: 'Custom Shopify apps and stores with multi-currency checkout and international shipping for brands selling abroad.',
     chips: ['SHOPIFY', 'MULTI-CURRENCY', 'GLOBAL-E'],
     img: '/assets/photos/shopify.jpg', href: '/services'
