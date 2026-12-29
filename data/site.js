@@ -93,8 +93,8 @@ export const SITE = {
     { name: 'CRM platform', kind: 'CRM tool', ui: 'crm',
       d: 'Our own CRM: every lead followed from first contact to paid invoice. Name withheld for confidentiality.',
       f: ['Lead pipeline with drag and drop stages', 'Email and WhatsApp follow-ups', 'Team targets and live reports', 'Invoices and payment links'] },
-    { name: 'Takeaway restaurant website', kind: 'Client website', ui: 'menu',
-      d: 'A takeaway seafood restaurant site built to drive phone orders, with a same-day sourced menu up front. Client name withheld for privacy.',
+    { name: 'Salty’s Seafood website', kind: 'Our hospitality brand', ui: 'menu',
+      d: 'The site for Salty’s Seafood, our own takeaway brand — built to drive phone orders, with a same-day sourced menu up front.',
       f: ['Daily menu of fresh, made-to-order seafood', 'Click-to-call ordering, no delivery fees', 'Hours, location and reviews up top', 'Fast, mobile-first pages'] }
   ],
 
@@ -145,7 +145,7 @@ export const SITE = {
       m: [['38', 'women artisans'], ['100%', 'of sales run by us'], ['Global', 'markets on the roadmap']], photo: '/assets/photos/process-discover.jpg' },
     { t: 'D2C brand expansion to the US market', tag: 'Global expansion', d: 'Delaware incorporation, Stripe payments and a localized marketing plan for an Indian D2C brand.',
       m: [['200%', 'revenue growth'], ['50K+', 'US customers'], ['3 months', 'to launch']] },
-    { t: 'Takeaway restaurant website', tag: 'Client website', d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch. Client name withheld for privacy.', m: [['Live', 'and taking orders'], ['1 team', 'design to launch']], photo: '/assets/photos/process-build.jpg' }
+    { t: 'Salty’s Seafood website', tag: 'Our hospitality brand', d: 'Ordering site for Salty’s Seafood, our own takeaway brand — live menu, call-to-order flow and an identity built from scratch.', m: [['Live', 'and taking orders'], ['1 team', 'design to launch']], photo: '/assets/photos/work-seafood.jpg' }
   ],
 
   markets: [

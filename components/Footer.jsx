@@ -20,6 +20,7 @@ export default function Footer() {
           <div><b>Explore</b>
             <Link href="/grow">Grow your brand</Link>
             <Link href="/global">Go global</Link><Link href="/team">Team</Link>
+            <Link href="/clients">Client portfolio</Link>
             <Link href="/contact">Contact</Link></div>
           <div><b>Legal</b>
             <Link href="/terms">Terms and conditions</Link>

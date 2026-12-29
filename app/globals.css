@@ -1353,3 +1353,21 @@ html[data-route="contact"]{--aur1:rgba(107,12,21,.17);--aur2:rgba(107,12,21,.09)
 .gfinal .btn:hover{background:var(--air);border-color:var(--air);color:#fff}
 .gfinal-alt{font:400 13px var(--mono);color:rgba(232,232,234,.55)}
 .gfinal-alt a{color:#e8e8ea}
+
+/* ---------- private client portfolio (/clients + /clients/view) ---------- */
+.case-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.vault-form{max-width:640px}
+.vault{position:relative;user-select:none}
+/* watermark: the viewer's own details tiled across the page, so a screenshot
+   or forward is always traceable to its requester */
+.vwm{position:fixed;inset:-10%;z-index:40;pointer-events:none;display:flex;flex-wrap:wrap;
+  gap:70px 90px;align-content:space-between;transform:rotate(-22deg);opacity:.07}
+.vwm span{font:500 13px var(--mono);letter-spacing:.14em;color:var(--ink);white-space:nowrap}
+.vault-list{display:grid;margin-top:clamp(30px,5vw,54px);border-top:1px solid rgba(11,11,12,.32)}
+.vault-row{display:flex;justify-content:space-between;align-items:center;gap:24px;
+  padding:20px 2px;border-bottom:1px solid rgba(11,11,12,.32)}
+.vault-row h3{font-size:clamp(18px,2.2vw,24px)}
+.vault-row p{color:var(--muted);margin-top:6px;max-width:52ch;font-size:15px}
+.vault-row b{flex:none;font:500 13px var(--mono);letter-spacing:.06em;color:var(--red);text-align:right}
+.vault-row b.tbd{color:var(--muted)}
+@media (max-width:700px){.vault-row{flex-direction:column;align-items:flex-start;gap:10px}.vault-row b{text-align:left}}

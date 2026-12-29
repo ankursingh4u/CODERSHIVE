@@ -22,25 +22,28 @@ const CASES = [
     href: '/global'
   },
   {
-    n: 'N°03', k: 'D2C FASHION', t: 'Ethnic wear brand online store',
-    d: 'Online store for a women’s ethnic wear label — kurtis, kurti sets and sarees handcrafted by Indian artisans. A Shopify build with cash on delivery, nationwide shipping and easy exchanges. Brand name withheld for client privacy.',
-    chips: ['SHOPIFY BUILD', 'COD & EXCHANGES', 'HANDCRAFTED RANGE'],
+    n: 'N°03', k: 'OUR BRAND / D2C FASHION', t: 'ThePehnavaah',
+    d: 'Our own women’s ethnic wear label — kurtis, kurti sets and sarees handcrafted by Indian artisans. A Shopify build with cash on delivery, nationwide shipping and easy exchanges.',
+    chips: ['OWN BRAND', 'SHOPIFY BUILD', 'COD & EXCHANGES'],
     m: [['Live', 'and taking orders'], ['Pan-India', 'shipping built in']],
-    img: '/assets/photos/work-ethnic.jpg', href: '/services'
+    img: '/assets/photos/work-ethnic.jpg', href: '/services',
+    live: 'https://www.thepehnavaah.com/', insta: 'https://www.instagram.com/thepehnavaah'
   },
   {
-    n: 'N°04', k: 'GIFTING D2C', t: 'Jewellery and gifting brand store',
-    d: 'Online store for a demi-fine jewellery and gifting brand — necklaces, bangles, jhumkas and curated gift boxes. A Shopify build with signature gift packaging, shop-by-budget browsing and a WhatsApp gifting stylist. Brand name withheld for client privacy.',
-    chips: ['SHOPIFY BUILD', 'WHATSAPP STYLIST', 'GIFT PACKAGING'],
+    n: 'N°04', k: 'OUR BRAND / GIFTING', t: 'Dilora',
+    d: 'Our own demi-fine jewellery and gifting brand — necklaces, bangles, jhumkas and curated gift boxes, with signature gift packaging, shop-by-budget browsing and a WhatsApp gifting stylist.',
+    chips: ['OWN BRAND', 'SHOPIFY BUILD', 'GIFT PACKAGING'],
     m: [['Live', 'and taking orders'], ['7-day', 'returns built in']],
-    img: '/assets/photos/work-jewellery.jpg', href: '/services'
+    img: '/assets/photos/work-jewellery.jpg', href: '/services',
+    live: 'https://dilora.store/', insta: 'https://www.instagram.com/dilora_gifts'
   },
   {
-    n: 'N°05', k: 'E-COMMERCE', t: 'Lifestyle products store',
-    d: 'A multi-category store for everyday lifestyle and pet products. A Shopify build with cash on delivery across India, bundle offers and fast dispatch. Brand name withheld for client privacy.',
-    chips: ['SHOPIFY BUILD', 'COD PAN-INDIA', 'BUNDLE OFFERS'],
+    n: 'N°05', k: 'OUR BRAND / E-COMMERCE', t: 'CartsHive',
+    d: 'Our own multi-category store for everyday lifestyle and pet products, with cash on delivery across India, bundle offers and fast dispatch.',
+    chips: ['OWN BRAND', 'SHOPIFY BUILD', 'COD PAN-INDIA'],
     m: [['Live', 'and taking orders'], ['Pan-India', 'cash on delivery']],
-    img: '/assets/photos/work-pet.jpg', href: '/services'
+    img: '/assets/photos/work-pet.jpg', href: '/services',
+    live: 'https://cartshive.com/', insta: 'https://www.instagram.com/cartshive'
   },
   {
     n: 'N°06', k: 'URL SHORTENER', t: 'Link shortening platform',
@@ -55,10 +58,11 @@ const CASES = [
     href: '/products'
   },
   {
-    n: 'N°08', k: 'HOSPITALITY', t: 'Takeaway restaurant website',
-    d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch. Client name withheld for privacy.',
-    chips: ['CLIENT SITE', 'LIVE MENU', 'WEB BUILD'],
-    img: '/assets/photos/work-seafood.jpg', href: '/services'
+    n: 'N°08', k: 'OUR BRAND / HOSPITALITY', t: 'Salty’s Seafood',
+    d: 'Ordering site for Salty’s Seafood, our own takeaway brand — live menu, call-to-order flow and an identity built from scratch.',
+    chips: ['OWN BRAND', 'LIVE MENU', 'WEB BUILD'],
+    img: '/assets/photos/work-seafood.jpg', href: '/services',
+    live: 'https://saltysseafood.com/'
   },
   {
     n: 'N°09', k: 'E-COMMERCE', t: 'Shopify apps and stores',
@@ -110,9 +114,12 @@ export default function CaseStudies() {
                   {c.m.map(([a, b]) => <div key={b}><b>{a}</b><span>{b}</span></div>)}
                 </div>
               )}
-              {c.live
-                ? <a className="rail-open" href={c.live} target="_blank" rel="noopener noreferrer">VISIT LIVE SITE <i>↗</i></a>
-                : <Link className="rail-open" href={c.href}>OPEN CASE <i>→</i></Link>}
+              <div className="case-links">
+                {c.live
+                  ? <a className="rail-open" href={c.live} target="_blank" rel="noopener noreferrer">VISIT LIVE SITE <i>↗</i></a>
+                  : <Link className="rail-open" href={c.href}>OPEN CASE <i>→</i></Link>}
+                {c.insta && <a className="rail-open" href={c.insta} target="_blank" rel="noopener noreferrer">INSTAGRAM <i>↗</i></a>}
+              </div>
             </div>
             {c.img
               ? <Shot img={c.img} alt={c.t} live={c.live} href={c.href} wide={c.img.includes('/previews/')} />
