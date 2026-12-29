@@ -94,6 +94,7 @@ export const SITE = {
       d: 'Our own CRM: every lead followed from first contact to paid invoice. Name withheld for confidentiality.',
       f: ['Lead pipeline with drag and drop stages', 'Email and WhatsApp follow-ups', 'Team targets and live reports', 'Invoices and payment links'] },
     { name: 'Salty’s Seafood website', kind: 'Our hospitality brand', ui: 'menu',
+      url: 'https://saltysseafood.com/', img: '/assets/previews/saltys.jpg',
       d: 'The site for Salty’s Seafood, our own takeaway brand — built to drive phone orders, with a same-day sourced menu up front.',
       f: ['Daily menu of fresh, made-to-order seafood', 'Click-to-call ordering, no delivery fees', 'Hours, location and reviews up top', 'Fast, mobile-first pages'] }
   ],
