@@ -1389,3 +1389,13 @@ html[data-route="home"] .aurora{
 /* TV slides carry real photos; the CSS viz is only a fallback */
 .oa-slide.has-img{padding:0}
 .oa-slide.has-img img{width:100%;height:100%;object-fit:cover;display:block}
+/* wide desktop: the stage fills its width — playlist | bigger screen | note
+   in one centered row, instead of a small screen floating in silver air */
+@media (min-width:1100px){
+  .stage{grid-template-columns:minmax(230px,.75fr) minmax(0,1.7fr) minmax(240px,.8fr);
+    align-items:center;column-gap:clamp(24px,3vw,56px)}
+  .stage-band{grid-column:1/-1}
+  .stage-playlist{position:static;grid-column:1;padding-left:clamp(20px,3vw,52px)}
+  .stage-shot{grid-column:2;width:min(760px,100%)}
+  .stage-blurb{grid-column:3;margin:0 clamp(20px,3vw,52px) 0 0;align-self:center}
+}
