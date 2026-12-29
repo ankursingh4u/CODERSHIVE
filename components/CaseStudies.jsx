@@ -79,14 +79,14 @@ const CASES = [
 function Shot({ img, alt, live, href, wide }) {
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
-  const y = useTransform(scrollYProgress, [0, 1], ['-4%', '4%']);
+  const y = useTransform(scrollYProgress, [0, 1], ['-2%', '2%']);
   return (
     <div ref={ref} className="case-3d">
       <TiltCard as="a" className={`case-shot${wide ? ' wide' : ''}`}
         href={live || href}
         {...(live ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
         {live && <span className="live-chip"><i className="air-dot" />LIVE</span>}
-        <motion.img src={img} alt={alt} loading="lazy" style={wide ? undefined : { y, scale: 1.1 }} />
+        <motion.img src={img} alt={alt} loading="lazy" style={wide ? undefined : { y, scale: 1.05 }} />
       </TiltCard>
     </div>
   );

@@ -15,8 +15,8 @@ function Panel({ s, index, groupLabel }) {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
 
   // Background drifts slower than the page; the slight scale keeps the edges covered.
-  const bgY = useTransform(scrollYProgress, [0, 1], reduce ? ['0%', '0%'] : ['-10%', '10%']);
-  const bgScale = useTransform(scrollYProgress, [0, 0.5, 1], reduce ? [1, 1, 1] : [1.16, 1.08, 1.16]);
+  const bgY = useTransform(scrollYProgress, [0, 1], reduce ? ['0%', '0%'] : ['-6%', '6%']);
+  const bgScale = useTransform(scrollYProgress, [0, 0.5, 1], reduce ? [1, 1, 1] : [1.08, 1.03, 1.08]);
 
   const Mock = !s.photo && s.visual ? SERVICE_VISUALS[s.visual] : null;
   const side = index % 2 === 0 ? 'left' : 'right';
