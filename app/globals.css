@@ -721,8 +721,10 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:#e8e8ea}
 .rhero-note.n2{top:40%;left:3%}
 .rhero-note.n3{top:56%;right:4%}
 .rhero-note.n4{bottom:33%;left:7%}
+/* 44px floor instead of 58px: "CodersHive." must fit a 320-390px phone without
+   clipping its first and last letters */
 .rhero-mark{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;user-select:none;
-  font:700 clamp(58px,13.4vw,275px)/1 var(--display);letter-spacing:-.05em}
+  font:700 clamp(44px,13.4vw,275px)/1 var(--display);letter-spacing:-.05em}
 .rhero-drift{display:grid;place-items:center}
 .rhero-word{white-space:nowrap;color:rgba(232,232,234,.24)}
 .rhero-word i{font-style:normal;color:rgba(255,59,48,.6)}
@@ -1287,6 +1289,11 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:#e8e8ea}
 .cmp-range{position:absolute;inset:0;z-index:3;width:100%;height:100%;margin:0;opacity:0;
   cursor:ew-resize;-webkit-appearance:none;appearance:none;background:transparent}
 .cmp:has(.cmp-range:focus-visible){outline:2px solid var(--ink);outline-offset:3px}
+/* on touch screens the full-area input would swallow vertical page swipes, so
+   shrink the hit area to a band around the handle knob */
+@media (pointer:coarse){
+  .cmp-range{inset:auto 0;top:calc(50% - 60px);height:120px;touch-action:none}
+}
 @media (max-width:560px){.cmp{aspect-ratio:4/3}}
 
 /* five steps that light up on scroll — readable before they light */

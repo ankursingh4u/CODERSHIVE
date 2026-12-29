@@ -44,8 +44,7 @@ export default function Contact() {
       <div className="section-blob navy" style={{ width: 280, height: 280, top: -60, right: -60 }} aria-hidden="true" />
       <div className="wrap contact-in">
         <Reveal>
-          <h2>Tell us what you want to build.</h2>
-          <p className="lede">We reply within 24 hours on working days.</p>
+          <h2>Or reach us directly.</h2>
           <ul className="info">
             <li><span>Email</span><a href={`mailto:${SITE.contact.email}`}>{SITE.contact.email}</a></li>
             <li><span>Phone</span><a href={`tel:${SITE.contact.phoneHref}`}>{SITE.contact.phone}</a></li>
