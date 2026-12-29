@@ -14,14 +14,16 @@ import ServicesGiant from '@/components/ServicesGiant';
 import ServicesSticky from '@/components/ServicesSticky';
 import ProcessTeaser from '@/components/ProcessTeaser';
 import ContactCTA from '@/components/ContactCTA';
+import SectionBackdrops from '@/components/SectionBackdrops';
 import { SITE } from '@/data/site';
 
 export default function Home() {
   return (
     <main>
+      <SectionBackdrops />
       <HeroReflekt />
       <Stage />
-      <section className="band intro-band" id="intro">
+      <section className="band intro-band" id="intro" data-bg="team">
         <div className="wrap intro-grid">
           <span className="intro-k"><i />Intro</span>
           <div>
@@ -33,13 +35,13 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <Story />
+      <div data-bg="team"><Story /></div>
       <OnAir />
-      <WorkRail />
+      <div data-bg="studio"><WorkRail /></div>
       <FeatureStory />
-      <ServicesGiant />
+      <div data-bg="coding"><ServicesGiant /></div>
       <ServicesSticky />
-      <section className="band tight">
+      <section className="band tight" data-bg="growth">
         <div className="wrap">
           <Reveal as="div" className="nextstep">
             <div>
@@ -52,7 +54,7 @@ export default function Home() {
           </Reveal>
         </div>
       </section>
-      <section className="band tight">
+      <section className="band tight" data-bg="seo">
         <div className="wrap">
           <div className="head">
             <span className="tag">The numbers</span>

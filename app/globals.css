@@ -1406,3 +1406,13 @@ html[data-route="home"] .aurora{
   background:linear-gradient(90deg,transparent 4%,rgba(107,12,21,.15) 32%,rgba(236,213,214,.55) 58%,transparent 94%)}
 .aurora .ab2{top:58%;transform:rotate(11deg) translate3d(0,calc(var(--scrollmix,0)*20vh),0);
   background:linear-gradient(90deg,transparent 6%,rgba(70,70,75,.18) 30%,rgba(236,213,214,.45) 62%,transparent 95%)}
+
+/* ---------- home: themed section backdrops (SectionBackdrops.jsx) ---------- */
+/* full-bleed photos that cross-fade behind the content as the matching
+   section scrolls into view; a silver veil keeps every word readable */
+.secbg{position:fixed;inset:0;z-index:0;pointer-events:none}
+.secbg i{position:absolute;inset:0;opacity:0;transition:opacity 1.2s var(--ease);
+  background-size:cover;background-position:center}
+.secbg i::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(232,232,234,.74),rgba(232,232,234,.84))}
+.secbg i.on{opacity:1}
