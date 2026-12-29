@@ -19,8 +19,8 @@ export default function ProcessPage() {
         lede="Five steps, a working demo every week, and a scope you agreed to before anyone wrote code."
       />
       <MarqueeBand words={['Discover', 'Design', 'Build', 'Launch', 'Grow']} />
-      <ProcessStages />
-      <Stack />
+      <div data-bg="coding"><ProcessStages /></div>
+      <div data-bg="team"><Stack /></div>
       <NextStep
         title="Ready to start at step one?"
         text="Discovery is a conversation, not an invoice. We will tell you what the build actually involves before you commit."

@@ -16,7 +16,7 @@ export default function GlobalPage() {
         title="Take your Indian business global."
         lede="Incorporation, banking, payments and marketing in four markets — handled as one project, with compliance built in. Never sold online before? Even better: you keep making the product, we run the selling."
       />
-      <Global />
+      <div data-bg="ops"><Global /></div>
       <NextStep
         title="Which market are you aiming at?"
         text="Each one has different costs, timelines and tax consequences. We will walk you through the real numbers before you pick."

@@ -17,7 +17,7 @@ export default function WorkPage() {
         lede="A look at recent projects — what the client needed, what we built, and what changed afterwards."
       />
       <MarqueeBand words={['Selected work', 'Explorations', 'CodersHive']} />
-      <CaseStudies />
+      <div data-bg="studio"><CaseStudies /></div>
       <NextStep
         title="Your project could be the next one here."
         text="Tell us where you are now and where you need to be. We will scope it honestly, including the parts we would not charge you for."

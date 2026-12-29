@@ -14,13 +14,11 @@ import ServicesGiant from '@/components/ServicesGiant';
 import ServicesSticky from '@/components/ServicesSticky';
 import ProcessTeaser from '@/components/ProcessTeaser';
 import ContactCTA from '@/components/ContactCTA';
-import SectionBackdrops from '@/components/SectionBackdrops';
 import { SITE } from '@/data/site';
 
 export default function Home() {
   return (
     <main>
-      <SectionBackdrops />
       <HeroReflekt />
       <Stage />
       <section className="band intro-band" id="intro" data-bg="team">

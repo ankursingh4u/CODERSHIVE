@@ -31,7 +31,7 @@ export default function ProductsPage() {
           </div>
         </div>
       </section>
-      <Products />
+      <div data-bg="coding"><Products /></div>
       <NextStep
         title="Want something like this for your business?"
         text="Every product here started as the same conversation: a specific problem, a scope, and a date."

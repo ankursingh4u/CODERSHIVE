@@ -1414,5 +1414,5 @@ html[data-route="home"] .aurora{
 .secbg i{position:absolute;inset:0;opacity:0;transition:opacity 1.2s var(--ease);
   background-size:cover;background-position:center}
 .secbg i::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(232,232,234,.74),rgba(232,232,234,.84))}
+  background:linear-gradient(180deg,rgba(232,232,234,.52),rgba(232,232,234,.66))}
 .secbg i.on{opacity:1}

@@ -16,7 +16,7 @@ export default function CareersPage() {
         lede="We hire people who want to ship real things early. You will work on live client projects from your first week, with someone senior reviewing everything you touch."
       />
       <MarqueeBand words={['Join the hive', 'Build', 'Learn', 'Ship']} />
-      <Careers />
+      <div data-bg="team"><Careers /></div>
     </main>
   );
 }

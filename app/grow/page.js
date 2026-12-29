@@ -33,7 +33,7 @@ export default function GrowPage() {
         <div className="cta"><WhatsAppCta /></div>
       </PageHeader>
 
-      <section className="band tight">
+      <section className="band tight" data-bg="studio">
         <div className="wrap">
           <div className="head">
             <span className="tag">Photos sell products</span>
@@ -49,8 +49,8 @@ export default function GrowPage() {
         </div>
       </section>
 
-      <GrowCards />
-      <GrowSteps />
+      <div data-bg="growth"><GrowCards /></div>
+      <div data-bg="team"><GrowSteps /></div>
 
       <NextStep
         title="A village workshop now sells to the world."

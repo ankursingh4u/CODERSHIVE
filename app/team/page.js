@@ -10,7 +10,7 @@ export default function TeamPage() {
   return (
     <main>
       <TeamHero />
-      <Team />
+      <div data-bg="team"><Team /></div>
     </main>
   );
 }
