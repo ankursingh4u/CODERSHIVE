@@ -45,13 +45,13 @@ export default function WorkRail() {
 
   return (
     <section className="rail" ref={secRef}>
+      {/* heading sits above the track so it never slides off-screen mid-scrub */}
+      <div className="wrap rail-top">
+        <span className="rail-k">Work</span>
+        <h2>Selected work &amp; explorations</h2>
+        <Link className="rail-cta" href="/work">VIEW ALL PROJECTS <i>→</i></Link>
+      </div>
       <div className="rail-track" ref={trackRef}>
-        <div className="rail-head">
-          <span className="rail-k">Work</span>
-          <h2>Selected work<br />&amp; explorations</h2>
-          <Link className="rail-cta" href="/work">VIEW ALL PROJECTS <i>→</i></Link>
-        </div>
-
         {CASES.map((c) => (
           <article className="rail-case" key={c.n}>
             <span className="rail-n">{c.n} / {c.k}</span>

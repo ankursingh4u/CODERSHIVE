@@ -828,7 +828,7 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:#e8e8ea}
 .stage-tag{right:12px}
 .stage-reflection{margin-top:4px;border-radius:10px;overflow:hidden;transform:scaleY(-1);opacity:.16;filter:blur(1.2px);
   -webkit-mask-image:linear-gradient(0deg,#000 10%,transparent 60%);mask-image:linear-gradient(0deg,#000 10%,transparent 60%)}
-.stage-reflection{aspect-ratio:1464/658}
+.stage-reflection{height:clamp(44px,8vh,100px)}
 .stage-reflection img{width:100%;height:100%;object-fit:cover;display:block}
 .stage-blurb{margin:0 clamp(18px,4vw,52px) 0 auto;max-width:46ch;
   font:400 11px/1.95 var(--mono);letter-spacing:.06em;color:var(--muted)}
@@ -839,10 +839,10 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:#e8e8ea}
 
 /* ---------- pinned horizontal work rail ---------- */
 .rail{position:relative;overflow:hidden;background:var(--bg)}
-.rail-track{display:flex;align-items:center;gap:clamp(30px,5vw,80px);width:max-content;min-height:100vh;
-  padding:clamp(40px,6vh,90px) clamp(20px,5vw,80px)}
-.rail-head{display:grid;gap:24px;align-content:center;width:min(500px,80vw)}
-.rail-head h2{font:600 clamp(42px,5.8vw,88px)/0.98 var(--display);letter-spacing:-.032em;color:#6a6a6e;max-width:none}
+.rail-track{display:flex;align-items:center;gap:clamp(30px,5vw,80px);width:max-content;
+  padding:clamp(28px,5vh,60px) clamp(20px,5vw,80px) clamp(40px,6vh,80px)}
+.rail-top{display:grid;gap:12px;padding-top:clamp(36px,6vh,70px)}
+.rail-top h2{font:600 clamp(32px,4.4vw,60px)/1 var(--display);letter-spacing:-.03em;color:var(--ink);max-width:none}
 .rail-k{font:400 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .rail-cta{display:inline-flex;align-items:center;gap:10px;width:max-content;text-decoration:none;
   font:500 12px var(--mono);letter-spacing:.1em;color:var(--ink);border-bottom:1px solid rgba(11,11,12,.4);padding-bottom:6px}
@@ -869,8 +869,8 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:#e8e8ea}
 .rail-archive{display:grid;gap:20px;align-content:center;width:min(440px,78vw)}
 .rail-archive p{font:500 clamp(22px,2.5vw,36px)/1.25 var(--display);letter-spacing:-.02em;max-width:18ch}
 @media (max-width:900px){
-  .rail-track{width:auto;min-height:0;overflow-x:auto;scroll-snap-type:x mandatory}
-  .rail-head,.rail-case,.rail-archive{scroll-snap-align:start;flex:none}
+  .rail-track{width:auto;overflow-x:auto;scroll-snap-type:x mandatory}
+  .rail-case,.rail-archive{scroll-snap-align:start;flex:none}
 }
 
 /* ---------- giant stacked services words ---------- */
@@ -1386,3 +1386,6 @@ html[data-route="contact"]{--aur1:rgba(107,12,21,.17);--aur2:rgba(107,12,21,.09)
 html[data-route="home"] .aurora{
   filter:hue-rotate(calc(var(--scrollmix,0)*55deg)) saturate(calc(1 + var(--scrollmix,0)*.35));
   transition:filter .3s linear}
+/* TV slides carry real photos; the CSS viz is only a fallback */
+.oa-slide.has-img{padding:0}
+.oa-slide.has-img img{width:100%;height:100%;object-fit:cover;display:block}

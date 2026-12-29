@@ -25,10 +25,13 @@ function Timecode() {
   return <span className="oa-tc">{tc}</span>;
 }
 
+/* Each slide shows a real photo; the CSS viz stays as a fallback for any
+   slide without one. Swap `img` values as better 16:9 shots arrive. */
 const SLIDES = [
   {
     t: 'Web apps & SaaS',
     d: 'Fast, secure platforms built with React and Node.js.',
+    img: '/assets/photos/web-dev.jpg',
     viz: (
       <div className="oa-viz oa-code">
         {[72, 48, 86, 34, 64, 90, 42, 58, 76, 30].map((w, i) => (
@@ -42,6 +45,7 @@ const SLIDES = [
   {
     t: 'Shopify apps and stores',
     d: 'Multi-currency checkout and international shipping, built in.',
+    img: '/assets/photos/shopify.jpg',
     viz: (
       <div className="oa-viz oa-shop">
         {Array.from({ length: 8 }, (_, i) => (
@@ -53,6 +57,7 @@ const SLIDES = [
   {
     t: 'CRM & PMS systems',
     d: 'Bookings, records, billing and reports in one place.',
+    img: '/assets/photos/crm.jpg',
     viz: (
       <div className="oa-viz oa-rows">
         {[88, 64, 76, 52, 80, 60].map((w, i) => (
@@ -66,6 +71,7 @@ const SLIDES = [
   {
     t: 'SEO, marketing & growth',
     d: 'Search, paid campaigns and affiliates that compound.',
+    img: '/assets/photos/seo.jpg',
     viz: (
       <div className="oa-viz oa-bars">
         {[30, 44, 38, 58, 50, 72, 64, 88].map((h, i) => (
@@ -98,12 +104,12 @@ export default function OnAir() {
       <div className="oa-stage">
         <div className="oa-tv">
           <AnimatePresence mode="wait">
-            <motion.div key={k} className="oa-slide"
+            <motion.div key={k} className={`oa-slide${s.img ? ' has-img' : ''}`}
               initial={{ opacity: 0, y: 40, scale: 0.98 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -30, scale: 0.98 }}
               transition={{ duration: 0.7, ease: EASE }}>
-              {s.viz}
+              {s.img ? <img src={s.img} alt={s.t} /> : s.viz}
             </motion.div>
           </AnimatePresence>
           <span className="oa-sound">SOUND OFF</span>
