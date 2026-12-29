@@ -116,19 +116,20 @@ export default function OnAir() {
         </div>
       </div>
 
-      <div className="oa-caption">
-        <AnimatePresence mode="wait">
-          <motion.div key={k}
-            initial={{ opacity: 0, x: -24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }}
-            transition={{ duration: 0.55, ease: EASE }}>
-            <h3>{s.t}</h3>
-            <p>{s.d}</p>
-          </motion.div>
-        </AnimatePresence>
-      </div>
-
-      <div className="oa-dots" aria-hidden="true">
-        {SLIDES.map((_, i) => <i key={i} className={i === k ? 'on' : ''} />)}
+      <div className="oa-foot">
+        <div className="oa-caption">
+          <AnimatePresence mode="wait">
+            <motion.div key={k}
+              initial={{ opacity: 0, x: -24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }}
+              transition={{ duration: 0.55, ease: EASE }}>
+              <h3>{s.t}</h3>
+              <p>{s.d}</p>
+            </motion.div>
+          </AnimatePresence>
+        </div>
+        <div className="oa-dots" aria-hidden="true">
+          {SLIDES.map((_, i) => <i key={i} className={i === k ? 'on' : ''} />)}
+        </div>
       </div>
     </section>
   );

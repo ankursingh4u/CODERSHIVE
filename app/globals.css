@@ -649,8 +649,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box
 .linkrow:hover i{transform:translateX(6px)}
 
 /* ---------- ON AIR showreel (dark broadcast set piece) ---------- */
-.onair{position:relative;min-height:min(88vh,760px);display:grid;grid-template-rows:auto 1fr;overflow:hidden;isolation:isolate;
-  padding:22px clamp(16px,4vw,40px) 26px;color:#e8e8ea;
+.onair{position:relative;overflow:hidden;isolation:isolate;
+  padding:22px clamp(16px,4vw,40px) clamp(22px,3.5vh,34px);color:#e8e8ea;
   background:radial-gradient(1000px 540px at 72% 14%,rgba(236,213,214,.07),transparent 62%),#0b0b0c}
 .onair::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
   background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px)}
@@ -658,8 +658,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box
   font:400 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(232,232,234,.72)}
 .oa-live{display:inline-flex;align-items:center;gap:8px;color:var(--air)}
 .oa-tc{font-variant-numeric:tabular-nums}
-.oa-stage{display:grid;place-items:center;padding:clamp(24px,4vh,34px) 0 clamp(90px,15vh,140px);position:relative;z-index:2}
-.oa-slide{width:min(720px,88vw);aspect-ratio:16/9;border-radius:14px;background:#121214;
+.oa-stage{display:grid;place-items:center;padding:clamp(18px,3vh,30px) 0 clamp(14px,2.2vh,24px);position:relative;z-index:2}
+.oa-slide{width:min(720px,88vw,calc((100svh - 340px)*1.78));aspect-ratio:16/9;border-radius:14px;background:#121214;
   border:1px solid rgba(255,255,255,.1);box-shadow:0 60px 120px -50px rgba(0,0,0,.9);
   display:grid;place-items:center;padding:clamp(18px,3vw,40px);overflow:hidden}
 .oa-viz{display:grid}
@@ -683,11 +683,12 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box
 .oa-bars i.hot{background:linear-gradient(to top,#6b0c15,#ff3b30)}
 @keyframes oain{from{opacity:0;transform:translateY(14px)}}
 @keyframes oaup{from{height:0}}
-.oa-caption{position:absolute;left:clamp(16px,4vw,40px);bottom:clamp(22px,5vh,50px);z-index:2;max-width:42ch;
-  border-left:2px solid var(--air);padding-left:16px}
+.oa-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;position:relative;z-index:2;
+  max-width:min(980px,94vw);margin:0 auto;width:100%}
+.oa-caption{max-width:46ch;border-left:2px solid var(--air);padding-left:16px}
 .oa-caption h3{font:600 clamp(22px,2.6vw,34px)/1.1 var(--display);letter-spacing:-.02em;color:#fff}
 .oa-caption p{color:rgba(232,232,234,.64);margin-top:6px;font-size:15px}
-.oa-dots{position:absolute;right:clamp(16px,4vw,40px);bottom:clamp(24px,5vh,52px);z-index:2;display:flex;gap:8px}
+.oa-dots{display:flex;gap:8px;padding-bottom:6px;flex:none}
 .oa-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.2);transition:background .3s,transform .3s}
 .oa-dots i.on{background:var(--air);transform:scale(1.25)}
 
@@ -1376,10 +1377,8 @@ html[data-route="contact"]{--aur1:rgba(107,12,21,.26);--aur2:rgba(107,12,21,.15)
 /* on air: below 900px the caption and dots flow under the TV instead of
    floating over reserved space — kills the big black void on phones/tablets */
 @media (max-width:900px){
-  .onair{min-height:0}
-  .oa-stage{padding:24px 0 12px}
-  .oa-caption{position:static;margin:18px auto 0;max-width:min(88vw,42ch);padding-left:14px}
-  .oa-dots{position:static;margin:14px auto 0;justify-content:center}
+  .oa-foot{flex-direction:column;align-items:flex-start;gap:14px}
+  .oa-dots{padding-bottom:0}
 }
 /* the aurora washes slowly change hue with scroll depth on the home page, so
    the background evolves through the story instead of sitting still */
