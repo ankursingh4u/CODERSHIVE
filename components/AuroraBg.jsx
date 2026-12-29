@@ -6,6 +6,8 @@ export default function AuroraBg() {
       <i className="a1" />
       <i className="a2" />
       <i className="a3" />
+      <span className="ab1" />
+      <span className="ab2" />
     </div>
   );
 }

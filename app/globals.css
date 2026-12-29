@@ -1147,23 +1147,23 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:#e8e8ea}
 
 /* site-wide aurora: three colour washes drifting behind the circuit lattice */
 .aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.aurora i{position:absolute;border-radius:50%;filter:blur(90px);will-change:transform}
-.aurora .a1{width:46vw;height:46vw;left:-12vw;top:-10vw;
-  background:radial-gradient(circle,var(--aur1,rgba(107,12,21,.1)),transparent 65%);animation:aur1 34s ease-in-out infinite alternate}
-.aurora .a2{width:40vw;height:40vw;right:-10vw;top:30vh;
-  background:radial-gradient(circle,var(--aur2,rgba(70,70,75,.13)),transparent 65%);animation:aur2 28s ease-in-out infinite alternate}
-.aurora .a3{width:36vw;height:36vw;left:22vw;bottom:-14vw;
-  background:radial-gradient(circle,var(--aur3,rgba(236,213,214,.55)),transparent 60%);animation:aur3 40s ease-in-out infinite alternate}
+.aurora i{position:absolute;border-radius:50%;filter:blur(110px);will-change:transform}
+.aurora .a1{width:58vw;height:58vw;left:-14vw;top:-12vw;
+  background:radial-gradient(circle,var(--aur1,rgba(107,12,21,.2)),transparent 65%);animation:aur1 34s ease-in-out infinite alternate}
+.aurora .a2{width:50vw;height:50vw;right:-12vw;top:28vh;
+  background:radial-gradient(circle,var(--aur2,rgba(70,70,75,.2)),transparent 65%);animation:aur2 28s ease-in-out infinite alternate}
+.aurora .a3{width:48vw;height:48vw;left:20vw;bottom:-16vw;
+  background:radial-gradient(circle,var(--aur3,rgba(236,213,214,.72)),transparent 60%);animation:aur3 40s ease-in-out infinite alternate}
 /* per-page aurora tints: RouteTint.jsx stamps data-route on <html>, each route
    shifts the three washes' hues while the silver/ink/maroon system stays put */
-html[data-route="services"]{--aur1:rgba(26,58,94,.14);--aur2:rgba(70,80,96,.14);--aur3:rgba(206,219,236,.6)}
-html[data-route="products"]{--aur1:rgba(64,36,106,.13);--aur2:rgba(70,70,75,.13);--aur3:rgba(223,214,236,.6)}
-html[data-route="work"]{--aur1:rgba(140,74,24,.13);--aur2:rgba(96,78,70,.13);--aur3:rgba(238,224,205,.62)}
-html[data-route="global"]{--aur1:rgba(8,92,86,.13);--aur2:rgba(60,76,75,.13);--aur3:rgba(203,230,226,.6)}
-html[data-route="grow"]{--aur1:rgba(158,106,16,.14);--aur2:rgba(107,12,21,.1);--aur3:rgba(241,228,199,.62)}
-html[data-route="process"]{--aur1:rgba(42,48,60,.16);--aur2:rgba(70,70,75,.15);--aur3:rgba(215,219,227,.6)}
-html[data-route="team"],html[data-route="careers"]{--aur1:rgba(150,62,22,.13);--aur2:rgba(86,70,66,.13);--aur3:rgba(240,221,206,.6)}
-html[data-route="contact"]{--aur1:rgba(107,12,21,.17);--aur2:rgba(107,12,21,.09);--aur3:rgba(236,213,214,.62)}
+html[data-route="services"]{--aur1:rgba(26,58,94,.22);--aur2:rgba(70,80,96,.22);--aur3:rgba(206,219,236,.75)}
+html[data-route="products"]{--aur1:rgba(64,36,106,.21);--aur2:rgba(70,70,75,.2);--aur3:rgba(223,214,236,.75)}
+html[data-route="work"]{--aur1:rgba(140,74,24,.21);--aur2:rgba(96,78,70,.2);--aur3:rgba(238,224,205,.78)}
+html[data-route="global"]{--aur1:rgba(8,92,86,.21);--aur2:rgba(60,76,75,.2);--aur3:rgba(203,230,226,.75)}
+html[data-route="grow"]{--aur1:rgba(158,106,16,.22);--aur2:rgba(107,12,21,.16);--aur3:rgba(241,228,199,.78)}
+html[data-route="process"]{--aur1:rgba(42,48,60,.25);--aur2:rgba(70,70,75,.23);--aur3:rgba(215,219,227,.75)}
+html[data-route="team"],html[data-route="careers"]{--aur1:rgba(150,62,22,.21);--aur2:rgba(86,70,66,.2);--aur3:rgba(240,221,206,.75)}
+html[data-route="contact"]{--aur1:rgba(107,12,21,.26);--aur2:rgba(107,12,21,.15);--aur3:rgba(236,213,214,.78)}
 @keyframes aur1{to{transform:translate(14vw,10vh) scale(1.15)}}
 @keyframes aur2{to{transform:translate(-10vw,-8vh) scale(1.2)}}
 @keyframes aur3{to{transform:translate(10vw,-6vh) scale(1.08)}}
@@ -1384,7 +1384,7 @@ html[data-route="contact"]{--aur1:rgba(107,12,21,.17);--aur2:rgba(107,12,21,.09)
 /* the aurora washes slowly change hue with scroll depth on the home page, so
    the background evolves through the story instead of sitting still */
 html[data-route="home"] .aurora{
-  filter:hue-rotate(calc(var(--scrollmix,0)*55deg)) saturate(calc(1 + var(--scrollmix,0)*.35));
+  filter:hue-rotate(calc(var(--scrollmix,0)*110deg)) saturate(calc(1 + var(--scrollmix,0)*.5));
   transition:filter .3s linear}
 /* TV slides carry real photos; the CSS viz is only a fallback */
 .oa-slide.has-img{padding:0}
@@ -1399,3 +1399,11 @@ html[data-route="home"] .aurora{
   .stage-shot{grid-column:2;width:min(760px,100%)}
   .stage-blurb{grid-column:3;margin:0 clamp(20px,3vw,52px) 0 0;align-self:center}
 }
+
+/* two diagonal ribbon layers riding scroll at different speeds — the visible
+   "layered" depth behind every page; static under reduced motion */
+.aurora .ab1,.aurora .ab2{position:absolute;left:-25%;right:-25%;height:34vh;filter:blur(64px);border-radius:0}
+.aurora .ab1{top:12%;transform:rotate(-13deg) translate3d(0,calc(var(--scrollmix,0)*-26vh),0);
+  background:linear-gradient(90deg,transparent 4%,rgba(107,12,21,.15) 32%,rgba(236,213,214,.55) 58%,transparent 94%)}
+.aurora .ab2{top:58%;transform:rotate(11deg) translate3d(0,calc(var(--scrollmix,0)*20vh),0);
+  background:linear-gradient(90deg,transparent 6%,rgba(70,70,75,.18) 30%,rgba(236,213,214,.45) 62%,transparent 95%)}
