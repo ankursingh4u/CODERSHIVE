@@ -1149,11 +1149,21 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:#e8e8ea}
 .aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 .aurora i{position:absolute;border-radius:50%;filter:blur(90px);will-change:transform}
 .aurora .a1{width:46vw;height:46vw;left:-12vw;top:-10vw;
-  background:radial-gradient(circle,rgba(107,12,21,.1),transparent 65%);animation:aur1 34s ease-in-out infinite alternate}
+  background:radial-gradient(circle,var(--aur1,rgba(107,12,21,.1)),transparent 65%);animation:aur1 34s ease-in-out infinite alternate}
 .aurora .a2{width:40vw;height:40vw;right:-10vw;top:30vh;
-  background:radial-gradient(circle,rgba(70,70,75,.13),transparent 65%);animation:aur2 28s ease-in-out infinite alternate}
+  background:radial-gradient(circle,var(--aur2,rgba(70,70,75,.13)),transparent 65%);animation:aur2 28s ease-in-out infinite alternate}
 .aurora .a3{width:36vw;height:36vw;left:22vw;bottom:-14vw;
-  background:radial-gradient(circle,rgba(236,213,214,.55),transparent 60%);animation:aur3 40s ease-in-out infinite alternate}
+  background:radial-gradient(circle,var(--aur3,rgba(236,213,214,.55)),transparent 60%);animation:aur3 40s ease-in-out infinite alternate}
+/* per-page aurora tints: RouteTint.jsx stamps data-route on <html>, each route
+   shifts the three washes' hues while the silver/ink/maroon system stays put */
+html[data-route="services"]{--aur1:rgba(26,58,94,.14);--aur2:rgba(70,80,96,.14);--aur3:rgba(206,219,236,.6)}
+html[data-route="products"]{--aur1:rgba(64,36,106,.13);--aur2:rgba(70,70,75,.13);--aur3:rgba(223,214,236,.6)}
+html[data-route="work"]{--aur1:rgba(140,74,24,.13);--aur2:rgba(96,78,70,.13);--aur3:rgba(238,224,205,.62)}
+html[data-route="global"]{--aur1:rgba(8,92,86,.13);--aur2:rgba(60,76,75,.13);--aur3:rgba(203,230,226,.6)}
+html[data-route="grow"]{--aur1:rgba(158,106,16,.14);--aur2:rgba(107,12,21,.1);--aur3:rgba(241,228,199,.62)}
+html[data-route="process"]{--aur1:rgba(42,48,60,.16);--aur2:rgba(70,70,75,.15);--aur3:rgba(215,219,227,.6)}
+html[data-route="team"],html[data-route="careers"]{--aur1:rgba(150,62,22,.13);--aur2:rgba(86,70,66,.13);--aur3:rgba(240,221,206,.6)}
+html[data-route="contact"]{--aur1:rgba(107,12,21,.17);--aur2:rgba(107,12,21,.09);--aur3:rgba(236,213,214,.62)}
 @keyframes aur1{to{transform:translate(14vw,10vh) scale(1.15)}}
 @keyframes aur2{to{transform:translate(-10vw,-8vh) scale(1.2)}}
 @keyframes aur3{to{transform:translate(10vw,-6vh) scale(1.08)}}

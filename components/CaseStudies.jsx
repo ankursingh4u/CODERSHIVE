@@ -12,7 +12,7 @@ const CASES = [
     d: 'A village workshop making handcrafted pooja products with 38 women artisans. They focus entirely on quality and manufacturing; we run everything else — the store, brand, payments, logistics and the route into international markets. Brand name withheld for client privacy.',
     chips: ['SHOPIFY BUILD', 'BRAND & PACKAGING', 'MANAGED GLOBAL SALES'],
     m: [['38', 'women artisans behind it'], ['100%', 'of sales run by us'], ['Global', 'markets on the roadmap']],
-    img: '/assets/photos/process-discover.jpg', href: '/global'
+    img: '/assets/photos/work-pooja.jpg', href: '/global'
   },
   {
     n: 'N°02', k: 'GLOBAL EXPANSION', t: 'D2C brand expansion to the US market',
@@ -26,21 +26,21 @@ const CASES = [
     d: 'Online store for a women’s ethnic wear label — kurtis, kurti sets and sarees handcrafted by Indian artisans. A Shopify build with cash on delivery, nationwide shipping and easy exchanges. Brand name withheld for client privacy.',
     chips: ['SHOPIFY BUILD', 'COD & EXCHANGES', 'HANDCRAFTED RANGE'],
     m: [['Live', 'and taking orders'], ['Pan-India', 'shipping built in']],
-    img: '/assets/photos/process-design.jpg', href: '/services'
+    img: '/assets/photos/work-ethnic.jpg', href: '/services'
   },
   {
     n: 'N°04', k: 'GIFTING D2C', t: 'Jewellery and gifting brand store',
     d: 'Online store for a demi-fine jewellery and gifting brand — necklaces, bangles, jhumkas and curated gift boxes. A Shopify build with signature gift packaging, shop-by-budget browsing and a WhatsApp gifting stylist. Brand name withheld for client privacy.',
     chips: ['SHOPIFY BUILD', 'WHATSAPP STYLIST', 'GIFT PACKAGING'],
     m: [['Live', 'and taking orders'], ['7-day', 'returns built in']],
-    img: '/assets/photos/process-launch.jpg', href: '/services'
+    img: '/assets/photos/work-jewellery.jpg', href: '/services'
   },
   {
     n: 'N°05', k: 'E-COMMERCE', t: 'Lifestyle products store',
     d: 'A multi-category store for everyday lifestyle and pet products. A Shopify build with cash on delivery across India, bundle offers and fast dispatch. Brand name withheld for client privacy.',
     chips: ['SHOPIFY BUILD', 'COD PAN-INDIA', 'BUNDLE OFFERS'],
     m: [['Live', 'and taking orders'], ['Pan-India', 'cash on delivery']],
-    img: '/assets/photos/process-build.jpg', href: '/services'
+    img: '/assets/photos/work-pet.jpg', href: '/services'
   },
   {
     n: 'N°06', k: 'URL SHORTENER', t: 'Link shortening platform',
@@ -58,7 +58,7 @@ const CASES = [
     n: 'N°08', k: 'HOSPITALITY', t: 'Takeaway restaurant website',
     d: 'Ordering site for a takeaway — live menu, call-to-order flow and a brand built from scratch. Client name withheld for privacy.',
     chips: ['CLIENT SITE', 'LIVE MENU', 'WEB BUILD'],
-    href: '/services'
+    img: '/assets/photos/work-seafood.jpg', href: '/services'
   },
   {
     n: 'N°09', k: 'E-COMMERCE', t: 'Shopify apps and stores',

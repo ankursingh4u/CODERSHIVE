@@ -36,7 +36,7 @@ export default function FeatureStory() {
         </div>
         <Reveal className="fstory-media" delay={0.18}>
           <span className="fstory-tag">HANDMADE / 38 ARTISANS / NAME CONFIDENTIAL</span>
-          <Image src="/assets/photos/process-discover.jpg" alt="Product planning sketches for a village workshop brand"
+          <Image src="/assets/photos/work-pooja.jpg" alt="Lit clay diyas on a tray — handcrafted pooja products"
             width={900} height={600} />
         </Reveal>
       </div>
