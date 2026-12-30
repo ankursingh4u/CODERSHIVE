@@ -8,12 +8,12 @@ import { usePathname } from 'next/navigation';
  * have solid backgrounds, so the backdrop naturally disappears behind them.
  * Re-observes on every route change. */
 const THEMES = [
-  { key: 'team', img: '/assets/gall/hive-08.jpg' },
+  { key: 'team', img: '/assets/photos/bg-team.jpg' },
   { key: 'coding', img: '/assets/photos/web-dev.jpg' },
   { key: 'studio', img: '/assets/photos/service-photostudio.jpg' },
   { key: 'growth', img: '/assets/photos/crm.jpg' },
-  { key: 'seo', img: '/assets/photos/seo.jpg' },
-  { key: 'ops', img: '/assets/photos/service-parcels.jpg' }
+  { key: 'seo', img: '/assets/photos/bg-seo.jpg' },
+  { key: 'ops', img: '/assets/photos/bg-ops.jpg' }
 ];
 
 export default function SectionBackdrops() {
