@@ -1,10 +1,5 @@
 import { Archivo, IBM_Plex_Mono } from 'next/font/google';
 import SmoothScroll from '@/components/SmoothScroll';
-import RouteTint from '@/components/RouteTint';
-import ScrollTint from '@/components/ScrollTint';
-import SectionBackdrops from '@/components/SectionBackdrops';
-import CircuitBackdrop from '@/components/CircuitBackdrop';
-import AuroraBg from '@/components/AuroraBg';
 import ScrollProgress from '@/components/ScrollProgress';
 import CursorGlow from '@/components/CursorGlow';
 import MagneticButtons from '@/components/MagneticButtons';
@@ -31,11 +26,6 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`${archivo.variable} ${archivoDisplay.variable} ${plexMono.variable}`}>
       <body>
         <SmoothScroll />
-        <RouteTint />
-        <ScrollTint />
-        <AuroraBg />
-        <SectionBackdrops />
-        <CircuitBackdrop />
         <ScrollProgress />
         <CursorGlow />
         <MagneticButtons />
