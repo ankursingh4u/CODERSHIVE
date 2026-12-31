@@ -65,7 +65,7 @@ export async function POST(request) {
         </table>
         <p>If this looks like a genuine business, approve it and the private link
         (valid 48 hours, watermarked with their name) is emailed to them automatically:</p>
-        <p><a href="${approveUrl}" style="display:inline-block;padding:12px 22px;background:#0b0b0c;color:#fff;text-decoration:none;border-radius:6px">APPROVE &amp; SEND LINK</a></p>
+        <p><a href="${approveUrl}" style="display:inline-block;padding:12px 22px;background:#111111;color:#fff;text-decoration:none;border-radius:6px">APPROVE &amp; SEND LINK</a></p>
         <p style="color:#777">If it does not look genuine, just ignore this email. The request expires on its own in 14 days.</p>`
     });
     return Response.json({ ok: true });
@@ -100,7 +100,7 @@ export async function GET(request) {
         <p>Hi ${escapeHtml(p.n)},</p>
         <p>Thanks for your interest in working with CodersHive. Here is your private
         link to our named client portfolio:</p>
-        <p><a href="${viewUrl}" style="display:inline-block;padding:12px 22px;background:#0b0b0c;color:#fff;text-decoration:none;border-radius:6px">OPEN THE PORTFOLIO</a></p>
+        <p><a href="${viewUrl}" style="display:inline-block;padding:12px 22px;background:#111111;color:#fff;text-decoration:none;border-radius:6px">OPEN THE PORTFOLIO</a></p>
         <p>The link is personal to you and expires in 48 hours. Please do not forward
         it — every page view is marked with the requester's details.</p>
         <p>— Team CodersHive · ${SITE.contact.email}</p>`

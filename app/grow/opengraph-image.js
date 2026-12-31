@@ -12,18 +12,18 @@ export default function Image() {
       <div style={{
         width: '100%', height: '100%', display: 'flex', flexDirection: 'column',
         justifyContent: 'space-between', padding: 72,
-        background: 'linear-gradient(170deg, #1a1a1c, #0b0b0c 60%)', color: '#e8e8ea'
+        background: '#111111', color: '#ffffff'
       }}>
         <div style={{ display: 'flex', alignItems: 'center', fontSize: 34, fontWeight: 700 }}>
-          Coders<span style={{ color: '#ecd5d6' }}>Hive</span>
+          Coders<span style={{ color: '#FFB400' }}>Hive</span>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div style={{ width: 84, height: 8, background: '#6b0c15', marginBottom: 36 }} />
+          <div style={{ width: 88, height: 8, background: '#FFB400', marginBottom: 40 }} />
           <div style={{ fontSize: 76, fontWeight: 700, letterSpacing: -2, lineHeight: 1.08, maxWidth: 980, color: '#ffffff' }}>
             You make it. We take it online and to the world.
           </div>
         </div>
-        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 26, color: '#b9b9bd' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 26, color: '#6E6E73' }}>
           <span>Grow your brand</span>
           <span>codershive.in/grow</span>
         </div>

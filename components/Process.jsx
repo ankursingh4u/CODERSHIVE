@@ -21,8 +21,8 @@ function GrowViz() {
       <svg className="gv-chart" viewBox="0 0 276 108" preserveAspectRatio="none">
         <defs>
           <linearGradient id="gvFill" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#ecd5d6" stopOpacity=".5" />
-            <stop offset="100%" stopColor="#ecd5d6" stopOpacity="0" />
+            <stop offset="0%" stopColor="#FFB400" stopOpacity=".5" />
+            <stop offset="100%" stopColor="#FFB400" stopOpacity="0" />
           </linearGradient>
         </defs>
         {[0, 1, 2, 3].map((i) => <line key={i} className="gv-grid" x1="0" x2="276" y1={20 + i * 24} y2={20 + i * 24} />)}

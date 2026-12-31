@@ -1,7 +1,6 @@
 import { Archivo, IBM_Plex_Mono } from 'next/font/google';
 import SmoothScroll from '@/components/SmoothScroll';
 import ScrollProgress from '@/components/ScrollProgress';
-import CursorGlow from '@/components/CursorGlow';
 import MagneticButtons from '@/components/MagneticButtons';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
@@ -18,7 +17,7 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: '#e8e8ea'
+  themeColor: '#ffffff'
 };
 
 export default function RootLayout({ children }) {
@@ -27,7 +26,6 @@ export default function RootLayout({ children }) {
       <body>
         <SmoothScroll />
         <ScrollProgress />
-        <CursorGlow />
         <MagneticButtons />
         <Nav />
         {children}
