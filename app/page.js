@@ -28,7 +28,7 @@ export default function Home() {
             <HighlightScroll text="→ Most software gets bought once and fought with daily. We build the other kind: web apps, CRM tools, PMS for hotels and hospitals, Shopify apps, iOS and Android apps — then we grow them with SEO, marketing and affiliate programs, and take Indian businesses global." />
             <LinkRows rows={[
               ['/contact', 'Start a project', '→'],
-              ['/products', 'See our products', '↘']
+              ['/pricing', 'See plans & pricing', '↘']
             ]} />
           </div>
         </div>

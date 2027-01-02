@@ -5,8 +5,8 @@ import { usePathname } from 'next/navigation';
 import Logo from './Logo';
 
 const LINKS = [
-  ['/services', 'Services'], ['/grow', 'Grow your brand'], ['/products', 'Products'],
-  ['/work', 'Work'], ['/global', 'Go global'], ['/team', 'Team']
+  ['/services', 'Services'], ['/grow', 'Grow your brand'], ['/work', 'Work'],
+  ['/pricing', 'Pricing'], ['/global', 'Go global'], ['/team', 'Team']
 ];
 
 export default function Nav() {
@@ -49,7 +49,7 @@ export default function Nav() {
         </button>
       </header>
       <div className="drawer">
-        {[...LINKS, ['/process', 'Process'], ['/contact', 'Contact']].map(([href, label]) => (
+        {[...LINKS, ['/products', 'Products'], ['/process', 'Process'], ['/contact', 'Contact']].map(([href, label]) => (
           <Link key={href} href={href} className={path === href ? 'active' : ''}>{label}</Link>
         ))}
       </div>
