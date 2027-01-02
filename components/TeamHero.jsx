@@ -10,6 +10,7 @@ import { SITE } from '@/data/site';
 
 /* real hive photos + the three founders, floating like Vendredi's faces */
 const IMGS = [
+  '/assets/gall/hive-team.jpg',
   ...Array.from({ length: 19 }, (_, i) => `/assets/gall/hive-${String(i + 1).padStart(2, '0')}.jpg`),
   '/assets/team/aakash.png', '/assets/team/harsh.png', '/assets/team/kiran.png'
 ];

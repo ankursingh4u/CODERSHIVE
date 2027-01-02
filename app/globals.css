@@ -966,6 +966,32 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:var(--paper)}
   .pstage-body{grid-template-columns:minmax(0,1fr)}
 }
 
+/* ---------- team: the big whole-hive photo + lightbox ---------- */
+.bigteam{display:grid;gap:24px;margin-bottom:clamp(72px,10vw,120px)}
+.bigteam-shot{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line-strong);
+  border-radius:var(--r);overflow:hidden;background:var(--ink);cursor:zoom-in;
+  box-shadow:0 48px 96px -56px rgba(17,17,17,.48);transition:border-color .3s}
+.bigteam-shot:hover{border-color:var(--ink)}
+.bigteam-shot img{width:100%;height:auto;display:block;transition:transform .8s var(--ease)}
+.bigteam-shot:hover img{transform:scale(1.02)}
+.bigteam-chip{position:absolute;right:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;
+  font:500 11px var(--mono);letter-spacing:.12em;color:var(--ink);background:var(--amber);
+  padding:8px 16px;border-radius:2px}
+.bigteam-chip i{font-style:normal}
+.bigteam-cap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 40px;align-items:baseline}
+.bigteam-cap>p:last-child{color:var(--grey);max-width:56ch}
+@media (max-width:760px){.bigteam-cap{grid-template-columns:minmax(0,1fr)}}
+.moment-zoom{display:block;width:100%;padding:0;border:none;background:none;cursor:zoom-in;border-radius:4px}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(17,17,17,.94);display:grid;place-items:center;
+  grid-template-rows:1fr auto;padding:24px;cursor:zoom-out}
+.lb img{max-width:min(1400px,94vw);max-height:84vh;width:auto;height:auto;border-radius:var(--r);
+  box-shadow:0 48px 96px -40px rgba(0,0,0,.8);cursor:default}
+.lb-cap{font:500 11px var(--mono);letter-spacing:.14em;color:var(--d-muted);padding-top:16px;text-align:center}
+.lb-x{position:absolute;top:16px;right:16px;width:48px;height:48px;border:1px solid var(--d-line);
+  border-radius:50%;background:transparent;color:var(--paper);font-size:24px;line-height:1;cursor:pointer;
+  transition:background .3s,color .3s,border-color .3s}
+.lb-x:hover{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+
 /* ---------- team moments ---------- */
 .moments-head{display:grid;gap:16px;margin:clamp(72px,10vw,120px) 0 clamp(24px,4vw,48px)}
 .moments{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative;z-index:1}

@@ -31,6 +31,16 @@ export default function Team() {
       .catch(() => {});
   }, []);
 
+  /* lightbox: any photo on this page opens full-size on click */
+  const [lb, setLb] = useState(null);
+  useEffect(() => {
+    if (!lb) return;
+    const onKey = (e) => { if (e.key === 'Escape') setLb(null); };
+    addEventListener('keydown', onKey);
+    document.body.style.overflow = 'hidden';
+    return () => { removeEventListener('keydown', onKey); document.body.style.overflow = ''; };
+  }, [lb]);
+
   return (
     <section id="team" className="band">
       <div className="wrap">
@@ -50,6 +60,20 @@ export default function Team() {
           ))}
         </div>
 
+        {/* the whole hive, one frame — big, and clickable for the full photo */}
+        <Reveal as="div" className="bigteam">
+          <button type="button" className="bigteam-shot"
+            onClick={() => setLb({ src: '/assets/gall/hive-team.jpg', cap: 'THE WHOLE HIVE / JAIPUR OFFICE' })}
+            aria-label="View the full team photo">
+            <img src="/assets/gall/hive-team.jpg" alt="The whole CodersHive team at the Jaipur office" />
+            <span className="bigteam-chip">VIEW FULL PHOTO <i>+</i></span>
+          </button>
+          <div className="bigteam-cap">
+            <p className="lpad-k" style={{ color: 'var(--muted)', marginBottom: 0 }}>(CODERSHIVE) THE WHOLE HIVE</p>
+            <p>Every person who builds, markets and runs the work on this site — one office in Jaipur, one frame. Office cat included.</p>
+          </div>
+        </Reveal>
+
         {/* moments: a photo journal the team can keep posting to */}
         <div className="moments-head">
           <span className="tag">Moments from the hive</span>
@@ -59,7 +83,10 @@ export default function Team() {
           {moments.map((mo, i) => (
             <Reveal as="div" className="rv" key={mo.id || mo.k} delay={(i % 4) * 0.08}>
               <article className="moment">
-                <figure><img src={mo.img} alt={mo.t} loading="lazy" /></figure>
+                <button type="button" className="moment-zoom" aria-label={`View photo: ${mo.t}`}
+                  onClick={() => setLb({ src: mo.img, cap: mo.k })}>
+                  <figure><img src={mo.img} alt={mo.t} loading="lazy" /></figure>
+                </button>
                 <em>{mo.k}</em>
                 <p>{mo.t}</p>
               </article>
@@ -87,6 +114,15 @@ export default function Team() {
           <Link className="btn ghost" href="/careers">Apply to join</Link>
         </Reveal>
       </div>
+
+      {/* fullscreen photo viewer */}
+      {lb && (
+        <div className="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" onClick={() => setLb(null)}>
+          <img src={lb.src} alt={lb.cap || 'Team photo'} onClick={(e) => e.stopPropagation()} />
+          <p className="lb-cap">{lb.cap}</p>
+          <button type="button" className="lb-x" aria-label="Close photo" onClick={() => setLb(null)}>×</button>
+        </div>
+      )}
     </section>
   );
 }
