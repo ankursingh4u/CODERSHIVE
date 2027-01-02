@@ -69,7 +69,6 @@ const FAQ = [
 /* per-unit rates for the build-your-own calculator */
 const RATE = { post: 299, reel: 599, meta: 999, edit: 499, gup: 299, page1: 1999, page: 999, dslr: 3999, gbp: 599, ig: 299 };
 const MGMT = 699;       // account management, included in the monthly price
-const MIN_MONTHLY = 2499;
 
 function Stepper({ label, sub, value, onChange }) {
   return (
@@ -98,7 +97,8 @@ export default function Pricing() {
 
   const q = useMemo(() => {
     const items = posts * RATE.post + reels * RATE.reel + meta * RATE.meta + edits * RATE.edit + (gup ? RATE.gup : 0);
-    const monthly = items > 0 ? Math.max(MIN_MONTHLY, items + MGMT) : 0;
+    // no minimum: someone with a website already may only need a campaign run
+    const monthly = items > 0 ? items + MGMT : 0;
     const once = (pages > 0 ? RATE.page1 + (pages - 1) * RATE.page : 0) + dslr * RATE.dslr + (gbp ? RATE.gbp : 0) + (ig ? RATE.ig : 0);
     return { monthly, once, first: monthly + once };
   }, [posts, reels, meta, edits, gup, pages, dslr, gbp, ig]);
@@ -199,7 +199,8 @@ export default function Pricing() {
               <a className="btn" href={wa} target="_blank" rel="noopener noreferrer">Send my plan on WhatsApp</a>
               <button type="button" className="btn ghost" onClick={copyQuote}>{copied ? 'Copied ✓' : 'Copy my quote'}</button>
               <p className="pr-note">Account management ({inr(MGMT)} a month) is included in the monthly price.
-                Minimum monthly plan is {inr(MIN_MONTHLY)}, for at least 3 months. Ad budget is extra.</p>
+                Already have a website? Pick only the marketing you need — there is no minimum.
+                Monthly plans run for at least 3 months. Ad budget is extra.</p>
             </motion.aside>
           </div>
         </div>
