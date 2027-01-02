@@ -82,9 +82,9 @@ export default function Team() {
         <Reveal as="div" className="careers">
           <div>
             <h3>Join the hive</h3>
-            <p>No roles are open right now, but we always read applications from people who build. Show us something you have made and tell us what you want to work on.</p>
+            <p>We hire people who build. Show us something you have made, tell us what you want to work on, and we will take it from there.</p>
           </div>
-          <Link className="btn ghost" href="/careers">Send an open application</Link>
+          <Link className="btn ghost" href="/careers">Apply to join</Link>
         </Reveal>
       </div>
     </section>

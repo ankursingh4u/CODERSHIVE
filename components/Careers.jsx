@@ -41,10 +41,10 @@ export default function Careers() {
     <section className="band tight" id="apply">
       <div className="wrap apply-wrap">
         <div>
-          <h2>Open application</h2>
-          <p className="lede">We are not listing specific roles right now, but we always read applications
-            from people who build. Tell us what you are good at and show us something you have made —
-            a link to real work counts for more than a long CV.</p>
+          <h2>Apply</h2>
+          <p className="lede">Tell us what you are good at and show us something you have made —
+            a link to real work counts for more than a long CV. We read every application
+            and reply within a week.</p>
           <ul className="info">
             <li><span>Email</span><a href={`mailto:${SITE.contact.email}`}>{SITE.contact.email}</a></li>
             <li><span>Office</span>{SITE.contact.address}</li>
