@@ -1010,12 +1010,14 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:var(--paper)}
 .teamhero{height:420vh;position:relative;z-index:1}
 .th-sticky{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
 .th-stage{position:absolute;left:50%;top:50%;width:0;height:0;z-index:1}
-.th-bubble{position:absolute;left:0;top:0;border-radius:50%;overflow:hidden;
+.th-bubble{position:absolute;left:0;top:0;border-radius:50%;overflow:hidden;padding:0;
   box-shadow:0 16px 32px -16px rgba(17,17,17,.4);border:2px solid var(--paper);background:var(--ink)}
+button.th-bubble{cursor:zoom-in;transition:box-shadow .3s}
+button.th-bubble:hover{box-shadow:0 0 0 3px var(--amber),0 16px 32px -16px rgba(17,17,17,.4)}
 .th-bubble img{width:100%;height:100%;object-fit:cover;display:block}
 .th-bubble.chip{display:grid;place-items:center;background:var(--amber);border-color:var(--amber)}
 .th-bubble.chip span{color:var(--ink);font:700 15px var(--display)}
-.th-head{position:absolute;z-index:2;text-align:center;max-width:90vw;display:grid;gap:16px;justify-items:center}
+.th-head{position:absolute;z-index:2;text-align:center;max-width:90vw;display:grid;gap:16px;justify-items:center;pointer-events:none}
 .th-head .tag{justify-self:center}
 .th-head h1{font-size:clamp(40px,6.6vw,96px);line-height:1.02;letter-spacing:-.03em;max-width:none}
 .th-head h1 u{text-decoration-thickness:3px;text-underline-offset:8px;text-decoration-color:var(--amber)}
