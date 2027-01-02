@@ -1129,6 +1129,55 @@ body.nav-on-dark .nav:not(.solid) .menu span{background:var(--paper)}
 .vault-row b.tbd{color:var(--grey)}
 @media (max-width:700px){.vault-row{flex-direction:column;align-items:flex-start;gap:8px}.vault-row b{text-align:left}}
 
+/* ---------- home showcase: live brands + products, one long set piece ---------- */
+.shc{position:relative;padding:clamp(80px,10vw,144px) 0 0;overflow:hidden}
+.shc-ghost{position:absolute;left:50%;top:clamp(8px,2vw,40px);transform:translateX(-50%);z-index:0;
+  pointer-events:none;user-select:none;white-space:nowrap;
+  font:700 clamp(96px,22vw,380px)/1 var(--display);letter-spacing:-.04em;
+  color:transparent;-webkit-text-stroke:1px rgba(17,17,17,.08)}
+.shc-head{display:grid;gap:16px;margin-bottom:clamp(40px,6vw,72px);position:relative;z-index:1;max-width:72ch}
+.shc-head .lede{max-width:56ch}
+.shc-rule{display:block;height:2px;background:var(--amber);transform-origin:left;margin-top:16px}
+.shc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(56px,7vw,88px) 24px;position:relative;z-index:1}
+.shc-card{display:grid;gap:24px;align-content:start}
+.shc-card.full{grid-column:1/-1}
+.shc-frame{display:block;text-decoration:none;border-radius:var(--r);overflow:hidden;background:var(--ink);
+  border:1px solid var(--line-strong);box-shadow:0 48px 96px -56px rgba(17,17,17,.48);
+  will-change:clip-path;transition:border-color .3s,box-shadow .5s}
+.shc-frame:hover{border-color:var(--ink);box-shadow:0 56px 112px -56px rgba(17,17,17,.64)}
+.shc-bar{display:flex;align-items:center;gap:8px;padding:16px;background:var(--ink);border-bottom:1px solid var(--d-line)}
+.shc-bar>i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.2);flex:none}
+.shc-url{margin:0 auto;font:400 11px var(--mono);font-style:normal;letter-spacing:.06em;color:var(--d-muted);
+  padding:4px 16px;border:1px solid var(--d-line);border-radius:999px;max-width:60%;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shc-frame:hover .shc-url{color:var(--paper)}
+.shc-live{display:inline-flex;align-items:center;gap:8px;flex:none;
+  font:500 10px var(--mono);letter-spacing:.14em;color:var(--ink);background:var(--amber);
+  padding:4px 8px;border-radius:2px}
+.shc-live .air-dot{background:var(--ink);width:6px;height:6px}
+.shc-shot{display:block;aspect-ratio:1464/691;overflow:hidden;background:var(--ink)}
+.shc-card.half .shc-shot{aspect-ratio:4/3}
+.shc-shot img{width:100%;height:100%;object-fit:cover;object-position:top;will-change:transform}
+.shc-cap{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.shc-cap-main{display:grid;gap:8px;max-width:64ch;justify-items:start}
+.shc-cap-main h3{font-size:clamp(24px,2.6vw,36px);letter-spacing:-.02em}
+.shc-cap-main p{color:var(--grey);max-width:56ch}
+.shc-n{font:400 11px var(--mono);letter-spacing:.12em;color:var(--grey)}
+.shc-links{display:grid;gap:16px;align-content:start;flex:none;padding-top:8px}
+.shc-products{margin-top:clamp(64px,9vw,120px);background:var(--ink);padding:clamp(56px,8vw,96px) 0;position:relative;z-index:1}
+.shc-products .lpad-k{margin-bottom:clamp(24px,4vw,48px)}
+.shc-k{font:500 10px var(--mono);font-style:normal;letter-spacing:.12em;color:var(--amber);margin-left:8px}
+.shc-foot{display:flex;flex-wrap:wrap;gap:16px;margin-top:clamp(32px,5vw,56px)}
+.shc-products .btn{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+.shc-products .btn:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.shc-products .btn.ghost{background:transparent;color:var(--paper);border-color:rgba(255,255,255,.36)}
+.shc-products .btn.ghost:hover{border-color:var(--paper);background:transparent;color:var(--paper)}
+@media (max-width:900px){
+  .shc-grid{grid-template-columns:minmax(0,1fr)}
+  .shc-card.half .shc-shot{aspect-ratio:3/2}
+  .shc-links{display:flex;gap:24px;padding-top:0}
+}
+
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}

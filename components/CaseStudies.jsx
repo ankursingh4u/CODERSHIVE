@@ -26,7 +26,7 @@ const CASES = [
     d: 'Our own women’s ethnic wear label — kurtis, kurti sets and sarees handcrafted by Indian artisans. A Shopify build with cash on delivery, nationwide shipping and easy exchanges.',
     chips: ['OWN BRAND', 'SHOPIFY BUILD', 'COD & EXCHANGES'],
     m: [['Live', 'and taking orders'], ['Pan-India', 'shipping built in']],
-    img: '/assets/photos/work-ethnic.jpg', href: '/services',
+    img: '/assets/previews/pehnavaah.jpg', href: '/services',
     live: 'https://www.thepehnavaah.com/', insta: 'https://www.instagram.com/thepehnavaah'
   },
   {
@@ -34,7 +34,7 @@ const CASES = [
     d: 'Our own demi-fine jewellery and gifting brand — necklaces, bangles, jhumkas and curated gift boxes, with signature gift packaging, shop-by-budget browsing and a WhatsApp gifting stylist.',
     chips: ['OWN BRAND', 'SHOPIFY BUILD', 'GIFT PACKAGING'],
     m: [['Live', 'and taking orders'], ['7-day', 'returns built in']],
-    img: '/assets/photos/work-jewellery.jpg', href: '/services',
+    img: '/assets/previews/dilora.jpg', href: '/services',
     live: 'https://dilora.store/', insta: 'https://www.instagram.com/dilora_gifts'
   },
   {
@@ -42,7 +42,7 @@ const CASES = [
     d: 'Our own multi-category store for everyday lifestyle and pet products, with cash on delivery across India, bundle offers and fast dispatch.',
     chips: ['OWN BRAND', 'SHOPIFY BUILD', 'COD PAN-INDIA'],
     m: [['Live', 'and taking orders'], ['Pan-India', 'cash on delivery']],
-    img: '/assets/photos/work-pet.jpg', href: '/services',
+    img: '/assets/previews/cartshive.jpg', href: '/services',
     live: 'https://cartshive.com/', insta: 'https://www.instagram.com/cartshive'
   },
   {
@@ -61,7 +61,7 @@ const CASES = [
     n: 'N°08', k: 'OUR BRAND / HOSPITALITY', t: 'Salty’s Seafood',
     d: 'Ordering site for Salty’s Seafood, our own takeaway brand — live menu, call-to-order flow and an identity built from scratch.',
     chips: ['OWN BRAND', 'LIVE MENU', 'WEB BUILD'],
-    img: '/assets/photos/work-seafood.jpg', href: '/services',
+    img: '/assets/previews/saltys.jpg', href: '/services',
     live: 'https://saltysseafood.com/'
   },
   {

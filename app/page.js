@@ -4,7 +4,7 @@ import Stage from '@/components/Stage';
 import HighlightScroll from '@/components/HighlightScroll';
 import LinkRows from '@/components/LinkRows';
 import OnAir from '@/components/OnAir';
-import WorkRail from '@/components/WorkRail';
+import Showcase from '@/components/Showcase';
 import FeatureStory from '@/components/FeatureStory';
 import Story from '@/components/Story';
 import Counter from '@/components/Counter';
@@ -35,7 +35,7 @@ export default function Home() {
       </section>
       <div data-bg="team"><Story /></div>
       <OnAir />
-      <div data-bg="studio"><WorkRail /></div>
+      <Showcase />
       <FeatureStory />
       <div data-bg="coding"><ServicesGiant /></div>
       <ServicesSticky />
