@@ -22,19 +22,6 @@ export const SITE = {
       d: 'We are a small senior team in Jaipur, running our own products alongside client work. Same rule as the first week: build the thing that actually solves the problem, and stay on it after launch.' }
   ],
 
-  // Careers / hiring
-  roles: [
-    { t: 'Full-stack developer intern', type: 'Internship · 6 months', loc: 'Jaipur, on-site',
-      d: 'Work on real client builds in React and Node.js from week one, with a senior developer reviewing everything you ship.',
-      req: ['Comfortable with JavaScript and Git', 'Built at least one project end to end', 'Available full time for six months'] },
-    { t: 'Digital marketing intern', type: 'Internship · 6 months', loc: 'Jaipur, on-site',
-      d: 'Run live SEO and paid campaigns for real budgets, and report on what moved and what did not.',
-      req: ['Clear written English', 'Curious about search and analytics', 'Available full time for six months'] },
-    { t: 'HR and back-office intern', type: 'Internship · 6 months', loc: 'Jaipur, on-site',
-      d: 'Hiring, onboarding, vendor coordination and the operational work that keeps a studio running.',
-      req: ['Organised and reliable with follow-ups', 'Comfortable with spreadsheets and documents', 'Available full time for six months'] }
-  ],
-
   stats: [
     { n: 50, pre: '', suf: '+', label: 'Global expansions' },
     { n: 100, pre: '₹', suf: 'Cr+', label: 'Revenue generated for clients' },

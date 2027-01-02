@@ -82,9 +82,9 @@ export default function Team() {
         <Reveal as="div" className="careers">
           <div>
             <h3>Join the hive</h3>
-            <p>Six-month paid internships in software, digital marketing, HR and back-office operations, with mentorship and live projects. Stipend ₹3,000 to ₹5,000 a month, with a review after three months.</p>
+            <p>No roles are open right now, but we always read applications from people who build. Show us something you have made and tell us what you want to work on.</p>
           </div>
-          <Link className="btn ghost" href="/careers">See open roles</Link>
+          <Link className="btn ghost" href="/careers">Send an open application</Link>
         </Reveal>
       </div>
     </section>

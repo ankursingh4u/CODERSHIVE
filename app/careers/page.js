@@ -4,7 +4,7 @@ import Careers from '@/components/Careers';
 
 export const metadata = {
   title: 'Careers | CodersHive',
-  description: 'Six-month paid internships in software, digital marketing and operations at CodersHive, Jaipur. Real client projects with senior mentorship.'
+  description: 'No roles are open right now, but we always read applications from people who build. Send us your work and tell us what you are good at.'
 };
 
 export default function CareersPage() {
@@ -13,7 +13,7 @@ export default function CareersPage() {
       <PageHeader
         eyebrow="Careers"
         title="Join the hive."
-        lede="We hire people who want to ship real things early. You will work on live client projects from your first week, with someone senior reviewing everything you touch."
+        lede="No roles are open right now. But we hire people who want to ship real things early — if that sounds like you, send an open application and we will keep it on file."
       />
       <MarqueeBand words={['Join the hive', 'Build', 'Learn', 'Ship']} />
       <div data-bg="team"><Careers /></div>
