@@ -63,6 +63,9 @@ export default function HeroReflekt() {
 
   return (
     <section ref={ref} className={`rhero ${tone}`} onPointerMove={onMove} onPointerLeave={onLeave}>
+      {/* dim monochrome code reel running behind the whole stage */}
+      <video className="rhero-video" src="/assets/video/tech-hero.mp4"
+        autoPlay muted loop playsInline preload="metadata" aria-hidden="true" />
       {/* ambient set dressing: two drifting colour washes + rising dust embers */}
       <div className="rhero-fx" aria-hidden="true">
         <i className="rhero-aur a" />

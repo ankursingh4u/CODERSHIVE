@@ -113,6 +113,62 @@ function BrandCard({ b }) {
   );
 }
 
+/* Pinned zoom intro: the screen starts as a small tile between two headline
+   lines; scrolling splits the headline apart and scales the tile until the
+   showreel fills the whole viewport, then the page continues into the cards.
+   Everything is scrubbed, so it plays forwards and backwards with the wheel. */
+function ZoomIntro() {
+  const ziRef = useRef(null);
+
+  useEffect(() => {
+    const zi = ziRef.current;
+    if (!zi) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const frame = zi.querySelector('.shc-zi-frame');
+    const video = zi.querySelector('.shc-zi-frame video');
+
+    const cover = () => {
+      const r = frame.getBoundingClientRect();
+      const base = r.width / Number(gsap.getProperty(frame, 'scaleX'));
+      const baseH = base * 9 / 16;
+      return Math.max(innerWidth / base, innerHeight / baseH) * 1.02;
+    };
+
+    const ctx = gsap.context(() => {
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: zi, start: 'top top', end: '+=220%',
+          scrub: 0.5, pin: true, anticipatePin: 1, invalidateOnRefresh: true
+        }
+      });
+      tl.fromTo(frame, { scale: 0.3 }, { scale: 1, duration: 0.45, ease: 'none' }, 0)
+        .fromTo(video, { scale: 1.3 }, { scale: 1, duration: 1, ease: 'none' }, 0)
+        .to('.shc-zi-line.a', { xPercent: -68, opacity: 0, duration: 0.45, ease: 'none' }, 0.08)
+        .to('.shc-zi-line.b', { xPercent: 68, opacity: 0, duration: 0.45, ease: 'none' }, 0.08)
+        .to(frame, { scale: cover, borderRadius: 0, duration: 0.4, ease: 'none' }, 0.5)
+        .fromTo('.shc-zi-cap', { opacity: 0, y: 48 }, { opacity: 1, y: 0, duration: 0.18, ease: 'none' }, 0.78);
+    }, zi);
+    return () => ctx.revert();
+  }, []);
+
+  return (
+    <div className="shc-zi" ref={ziRef}>
+      <div className="shc-zi-stage">
+        <h2 className="shc-zi-title" aria-label="Talk is cheap. Watch it run.">
+          <span className="shc-zi-line a">Talk is cheap<i>.</i></span>
+          <span className="shc-zi-line b">Watch it run<i>.</i></span>
+        </h2>
+        <div className="shc-zi-frame">
+          <video src="/assets/video/tech-reel.mp4" autoPlay muted loop playsInline preload="metadata" />
+          <span className="shc-zi-hud"><b className="shc-live"><span className="air-dot" />LIVE</b>
+            <em>SHOWREEL / THE STACK AT WORK</em></span>
+        </div>
+        <p className="shc-zi-cap">(CODERSHIVE) FOUR BRANDS, FOUR PRODUCTS — ALL IN PRODUCTION <i>↓</i></p>
+      </div>
+    </div>
+  );
+}
+
 export default function Showcase() {
   const secRef = useRef(null);
 
@@ -133,6 +189,7 @@ export default function Showcase() {
 
   return (
     <section className="shc" id="showcase" ref={secRef}>
+      <ZoomIntro />
       <span className="shc-ghost" aria-hidden="true">SHIPPED</span>
 
       <div className="wrap">
